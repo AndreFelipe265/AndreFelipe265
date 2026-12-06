@@ -1,0 +1,65 @@
+<svg width="800" height="320" viewBox="0 0 800 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo da janela -->
+  <rect x="2" y="2" width="796" height="316" rx="12" fill="#0e0b16" stroke="#4c1d95" stroke-width="1.5"/>
+
+  <!-- Barra superior do terminal -->
+  <path d="M2 14C2 7.37258 7.37258 2 14 2H786C792.627 2 798 7.37258 798 14V38H2V14Z" fill="#171126"/>
+  <line x1="2" y1="38" x2="798" y2="38" stroke="#3b0764" stroke-width="1"/>
+
+  <!-- Botões da janela -->
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="400" y="24" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="12">andrefelipe@unit: ~</text>
+
+  <!-- Comando neofetch -->
+  <text x="28" y="68" font-family="monospace" font-size="13.5">
+    <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan><tspan fill="#f8fafc">neofetch</tspan>
+  </text>
+
+  <!-- Emblema roxo à esquerda -->
+  <rect x="34" y="92" width="170" height="165" rx="14" fill="#171126" stroke="#6b21a8" stroke-width="1.5"/>
+  <text x="119" y="168" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="46" font-weight="bold">&gt;_</text>
+  <text x="119" y="198" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2">INFRA · BACKEND</text>
+  <circle cx="99" cy="225" r="4" fill="#4ade80"/>
+  <circle cx="119" cy="225" r="4" fill="#c084fc"/>
+  <circle cx="139" cy="225" r="4" fill="#38bdf8"/>
+
+  <!-- Informações estilo neofetch à direita -->
+  <text x="236" y="106" fill="#c084fc" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
+  <text x="236" y="122" fill="#4c1d95" font-family="monospace" font-size="13">────────────────────────</text>
+
+  <text x="236" y="146" font-family="monospace" font-size="13">
+    <tspan fill="#c084fc" font-weight="bold">Host:      </tspan><tspan fill="#e2e8f0">UNIT — Computer Science (6th sem)</tspan>
+  </text>
+  <text x="236" y="168" font-family="monospace" font-size="13">
+    <tspan fill="#38bdf8" font-weight="bold">Focus:     </tspan><tspan fill="#e2e8f0">Backend &amp; Server Infrastructure</tspan>
+  </text>
+  <text x="236" y="190" font-family="monospace" font-size="13">
+    <tspan fill="#4ade80" font-weight="bold">OS:        </tspan><tspan fill="#e2e8f0">Linux Enthusiast</tspan>
+  </text>
+  <text x="236" y="212" font-family="monospace" font-size="13">
+    <tspan fill="#f472b6" font-weight="bold">Languages: </tspan><tspan fill="#e2e8f0">Portuguese (Native), English (Intermediate)</tspan>
+  </text>
+  <text x="236" y="234" font-family="monospace" font-size="13">
+    <tspan fill="#facc15" font-weight="bold">Hobbies:   </tspan><tspan fill="#e2e8f0">Gaming, Linux, side projects, guitar</tspan>
+  </text>
+
+  <!-- Paleta de cores clássica do neofetch -->
+  <rect x="236" y="250" width="22" height="12" rx="2" fill="#1e1b4b"/>
+  <rect x="262" y="250" width="22" height="12" rx="2" fill="#6b21a8"/>
+  <rect x="288" y="250" width="22" height="12" rx="2" fill="#a855f7"/>
+  <rect x="314" y="250" width="22" height="12" rx="2" fill="#c084fc"/>
+  <rect x="340" y="250" width="22" height="12" rx="2" fill="#38bdf8"/>
+  <rect x="366" y="250" width="22" height="12" rx="2" fill="#4ade80"/>
+  <rect x="392" y="250" width="22" height="12" rx="2" fill="#f472b6"/>
+  <rect x="418" y="250" width="22" height="12" rx="2" fill="#f8fafc"/>
+
+  <!-- Prompt final com cursor piscando -->
+  <text x="28" y="296" font-family="monospace" font-size="13.5">
+    <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan>
+  </text>
+  <rect x="200" y="284" width="9" height="15" fill="#c084fc">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

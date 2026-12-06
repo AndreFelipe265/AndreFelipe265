@@ -17,18 +17,11 @@
   </a>
 </p>
 
+<br/>
+
+<img width="100%" src="./terminal.svg" alt="Terminal Neofetch" />
+
 </div>
-
----
-
-### About Me
-
-I'm **André Felipe Costa Barreto**, a Computer Science student from Aracaju, SE focused on **Server Infrastructure** and **Backend Development**. I enjoy diving into Linux environments, automating tasks, and building projects that spark my curiosity.
-
-- 🎓 **Education:** B.S. in Computer Science at UNIT *(finishing 6th semester)*
-- 🎯 **Goal:** Specialize in Server Infrastructure and Backend Engineering
-- 🎸 **Hobbies:** Gaming, Linux tinkering, personal side projects, and playing guitar
-- 🗣️ **Languages:** Portuguese (Native), English (Intermediate)
 
 ---
 
