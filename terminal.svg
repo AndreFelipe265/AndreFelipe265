@@ -1,65 +1,68 @@
 <svg width="800" height="320" viewBox="0 0 800 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Fundo da janela -->
-  <rect x="2" y="2" width="796" height="316" rx="12" fill="#0e0b16" stroke="#4c1d95" stroke-width="1.5"/>
+  <!-- Fundo da janela (modelo limpo com barra KDE Breeze Dark) -->
+  <rect x="2" y="2" width="796" height="316" rx="8" fill="#0d0a14" stroke="#4c1d95" stroke-width="1.5"/>
 
-  <!-- Barra superior do terminal -->
-  <path d="M2 14C2 7.37258 7.37258 2 14 2H786C792.627 2 798 7.37258 798 14V38H2V14Z" fill="#171126"/>
-  <line x1="2" y1="38" x2="798" y2="38" stroke="#3b0764" stroke-width="1"/>
+  <!-- Barra de título KDE Plasma (Breeze Dark) -->
+  <path d="M2 10C2 5.58172 5.58172 2 10 2H790C794.418 2 798 5.58172 798 10V36H2V10Z" fill="#181226"/>
+  <line x1="2" y1="36" x2="798" y2="36" stroke="#6b21a8" stroke-width="1.2"/>
 
-  <!-- Botões da janela -->
-  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
-  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
-  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
-  <text x="400" y="24" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="12">andrefelipe@unit: ~</text>
+  <!-- Título da janela -->
+  <text x="400" y="23" text-anchor="middle" fill="#d8b4fe" font-family="monospace" font-size="12">andrefelipe@linux: ~</text>
+
+  <!-- Botões da janela KDE Breeze à direita (Minimizar, Maximizar, Fechar) -->
+  <path d="M717 16.5L722 21.5L727 16.5" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M743 21.5L748 16.5L753 21.5" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="774" cy="19" r="9" fill="#2e1065" opacity="0.65"/>
+  <path d="M770 15L778 23M778 15L770 23" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
 
   <!-- Comando neofetch -->
-  <text x="28" y="68" font-family="monospace" font-size="13.5">
+  <text x="28" y="66" font-family="monospace" font-size="13.5">
     <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan><tspan fill="#f8fafc">neofetch</tspan>
   </text>
 
-  <!-- Emblema roxo à esquerda -->
-  <rect x="34" y="92" width="170" height="165" rx="14" fill="#171126" stroke="#6b21a8" stroke-width="1.5"/>
-  <text x="119" y="168" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="46" font-weight="bold">&gt;_</text>
-  <text x="119" y="198" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2">INFRA · BACKEND</text>
-  <circle cx="99" cy="225" r="4" fill="#4ade80"/>
-  <circle cx="119" cy="225" r="4" fill="#c084fc"/>
-  <circle cx="139" cy="225" r="4" fill="#38bdf8"/>
+  <!-- Placeholder do emblema à esquerda (para trocar pela arte ASCII depois) -->
+  <rect x="30" y="96" width="174" height="168" rx="10" fill="#151022" stroke="#6b21a8" stroke-width="1.5"/>
+  <text x="117" y="172" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="46" font-weight="bold">&gt;_</text>
+  <text x="117" y="204" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2">INFRA · BACKEND</text>
+  <circle cx="97" cy="232" r="4" fill="#4ade80"/>
+  <circle cx="117" cy="232" r="4" fill="#c084fc"/>
+  <circle cx="137" cy="232" r="4" fill="#38bdf8"/>
 
   <!-- Informações estilo neofetch à direita -->
-  <text x="236" y="106" fill="#c084fc" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
-  <text x="236" y="122" fill="#4c1d95" font-family="monospace" font-size="13">────────────────────────</text>
+  <text x="234" y="106" fill="#c084fc" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
+  <text x="234" y="122" fill="#4c1d95" font-family="monospace" font-size="13">────────────────────────</text>
 
-  <text x="236" y="146" font-family="monospace" font-size="13">
+  <text x="234" y="146" font-family="monospace" font-size="13">
     <tspan fill="#c084fc" font-weight="bold">Host:      </tspan><tspan fill="#e2e8f0">UNIT — Computer Science (6th semester)</tspan>
   </text>
-  <text x="236" y="168" font-family="monospace" font-size="13">
+  <text x="234" y="168" font-family="monospace" font-size="13">
     <tspan fill="#38bdf8" font-weight="bold">Focus:     </tspan><tspan fill="#e2e8f0">Server Infrastructure &amp; Backend</tspan>
   </text>
-  <text x="236" y="190" font-family="monospace" font-size="13">
-    <tspan fill="#4ade80" font-weight="bold">OS:        </tspan><tspan fill="#e2e8f0">Linux Enthusiast</tspan>
+  <text x="234" y="190" font-family="monospace" font-size="13">
+    <tspan fill="#4ade80" font-weight="bold">OS:        </tspan><tspan fill="#e2e8f0">CachyOS (testing NixOS)</tspan>
   </text>
-  <text x="236" y="212" font-family="monospace" font-size="13">
+  <text x="234" y="212" font-family="monospace" font-size="13">
     <tspan fill="#f472b6" font-weight="bold">Languages: </tspan><tspan fill="#e2e8f0">Portuguese (Native), English (Intermediate)</tspan>
   </text>
-  <text x="236" y="234" font-family="monospace" font-size="13">
+  <text x="234" y="234" font-family="monospace" font-size="13">
     <tspan fill="#facc15" font-weight="bold">Hobbies:   </tspan><tspan fill="#e2e8f0">Gaming, Linux, side projects, guitar</tspan>
   </text>
 
   <!-- Paleta de cores clássica do neofetch -->
-  <rect x="236" y="250" width="22" height="12" rx="2" fill="#1e1b4b"/>
-  <rect x="262" y="250" width="22" height="12" rx="2" fill="#6b21a8"/>
-  <rect x="288" y="250" width="22" height="12" rx="2" fill="#a855f7"/>
-  <rect x="314" y="250" width="22" height="12" rx="2" fill="#c084fc"/>
-  <rect x="340" y="250" width="22" height="12" rx="2" fill="#38bdf8"/>
-  <rect x="366" y="250" width="22" height="12" rx="2" fill="#4ade80"/>
-  <rect x="392" y="250" width="22" height="12" rx="2" fill="#f472b6"/>
-  <rect x="418" y="250" width="22" height="12" rx="2" fill="#f8fafc"/>
+  <rect x="234" y="252" width="22" height="12" rx="2" fill="#1e1b4b"/>
+  <rect x="260" y="252" width="22" height="12" rx="2" fill="#6b21a8"/>
+  <rect x="286" y="252" width="22" height="12" rx="2" fill="#a855f7"/>
+  <rect x="312" y="252" width="22" height="12" rx="2" fill="#c084fc"/>
+  <rect x="338" y="252" width="22" height="12" rx="2" fill="#38bdf8"/>
+  <rect x="364" y="252" width="22" height="12" rx="2" fill="#4ade80"/>
+  <rect x="390" y="252" width="22" height="12" rx="2" fill="#f472b6"/>
+  <rect x="416" y="252" width="22" height="12" rx="2" fill="#f8fafc"/>
 
-  <!-- Prompt final com cursor piscando -->
-  <text x="28" y="296" font-family="monospace" font-size="13.5">
+  <!-- Prompt final com cursor em bloco piscando -->
+  <text x="28" y="298" font-family="monospace" font-size="13.5">
     <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan>
   </text>
-  <rect x="200" y="284" width="9" height="15" fill="#c084fc">
+  <rect x="200" y="285" width="9" height="16" fill="#c084fc">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>
