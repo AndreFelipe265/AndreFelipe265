@@ -30,10 +30,10 @@
   <text x="236" y="122" fill="#4c1d95" font-family="monospace" font-size="13">────────────────────────</text>
 
   <text x="236" y="146" font-family="monospace" font-size="13">
-    <tspan fill="#c084fc" font-weight="bold">Host:      </tspan><tspan fill="#e2e8f0">UNIT — Computer Science (6th sem)</tspan>
+    <tspan fill="#c084fc" font-weight="bold">Host:      </tspan><tspan fill="#e2e8f0">UNIT — Computer Science (6th semester)</tspan>
   </text>
   <text x="236" y="168" font-family="monospace" font-size="13">
-    <tspan fill="#38bdf8" font-weight="bold">Focus:     </tspan><tspan fill="#e2e8f0">Backend &amp; Server Infrastructure</tspan>
+    <tspan fill="#38bdf8" font-weight="bold">Focus:     </tspan><tspan fill="#e2e8f0">Server Infrastructure &amp; Backend</tspan>
   </text>
   <text x="236" y="190" font-family="monospace" font-size="13">
     <tspan fill="#4ade80" font-weight="bold">OS:        </tspan><tspan fill="#e2e8f0">Linux Enthusiast</tspan>

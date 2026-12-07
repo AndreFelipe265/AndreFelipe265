@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=130&section=header&text=andre%20felipe%20barreto&fontColor=ffffff&fontSize=36&fontAlignY=40" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=155&section=header&text=andre%20felipe%20barreto&fontColor=ffffff&fontSize=34&fontAlign=50&fontAlignY=42" />
 
 ### Backend & Server Infrastructure Enthusiast
 *Building, breaking, and learning how systems work under the hood.*
