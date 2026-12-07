@@ -1,68 +1,90 @@
-<svg width="800" height="320" viewBox="0 0 800 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Fundo da janela (modelo limpo com barra KDE Breeze Dark) -->
-  <rect x="2" y="2" width="796" height="316" rx="8" fill="#0d0a14" stroke="#4c1d95" stroke-width="1.5"/>
+<svg width="800" height="356" viewBox="0 0 800 356" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo da janela (Catppuccin Mocha Base + borda Surface1) -->
+  <rect x="2" y="2" width="796" height="352" rx="8" fill="#1e1e2e" stroke="#45475a" stroke-width="1.5"/>
 
-  <!-- Barra de título KDE Plasma (Breeze Dark) -->
-  <path d="M2 10C2 5.58172 5.58172 2 10 2H790C794.418 2 798 5.58172 798 10V36H2V10Z" fill="#181226"/>
-  <line x1="2" y1="36" x2="798" y2="36" stroke="#6b21a8" stroke-width="1.2"/>
+  <!-- Barra de título KDE Plasma (Catppuccin Mocha Mantle) -->
+  <path d="M2 10C2 5.58172 5.58172 2 10 2H790C794.418 2 798 5.58172 798 10V36H2V10Z" fill="#181825"/>
+  <line x1="2" y1="36" x2="798" y2="36" stroke="#bd93f9" stroke-width="1.2" opacity="0.6"/>
 
   <!-- Título da janela -->
-  <text x="400" y="23" text-anchor="middle" fill="#d8b4fe" font-family="monospace" font-size="12">andrefelipe@linux: ~</text>
+  <text x="400" y="23" text-anchor="middle" fill="#bd93f9" font-family="monospace" font-size="12">andrefelipe@linux: ~</text>
 
   <!-- Botões da janela KDE Breeze à direita (Minimizar, Maximizar, Fechar) -->
-  <path d="M717 16.5L722 21.5L727 16.5" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M743 21.5L748 16.5L753 21.5" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="774" cy="19" r="9" fill="#2e1065" opacity="0.65"/>
-  <path d="M770 15L778 23M778 15L770 23" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M717 16.5L722 21.5L727 16.5" stroke="#cdd6f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M743 21.5L748 16.5L753 21.5" stroke="#cdd6f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="774" cy="19" r="9" fill="#313244" opacity="0.8"/>
+  <path d="M770 15L778 23M778 15L770 23" stroke="#f8f8f2" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Comando neofetch -->
+  <!-- Comando neofetch (cores Dracula) -->
   <text x="28" y="66" font-family="monospace" font-size="13.5">
-    <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan><tspan fill="#f8fafc">neofetch</tspan>
+    <tspan fill="#50fa7b" font-weight="bold">andrefelipe</tspan><tspan fill="#6272a4">@</tspan><tspan fill="#bd93f9" font-weight="bold">linux</tspan><tspan fill="#6272a4">:~$ </tspan><tspan fill="#f8f8f2">neofetch</tspan>
   </text>
 
-  <!-- Placeholder do emblema à esquerda (para trocar pela arte ASCII depois) -->
-  <rect x="30" y="96" width="174" height="168" rx="10" fill="#151022" stroke="#6b21a8" stroke-width="1.5"/>
-  <text x="117" y="172" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="46" font-weight="bold">&gt;_</text>
-  <text x="117" y="204" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="11" letter-spacing="2">INFRA · BACKEND</text>
-  <circle cx="97" cy="232" r="4" fill="#4ade80"/>
-  <circle cx="117" cy="232" r="4" fill="#c084fc"/>
-  <circle cx="137" cy="232" r="4" fill="#38bdf8"/>
+  <!-- Arte ASCII à esquerda (Dracula Purple) -->
+  <g fill="#bd93f9" font-family="'DejaVu Sans Mono', 'Fira Code', 'Courier New', monospace" font-size="8.2" xml:space="preserve">
+    <text x="24" y="92">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.88888888:.</text>
+    <text x="24" y="100.4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88888888.88888.</text>
+    <text x="24" y="108.8">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.8888888888888888.</text>
+    <text x="24" y="117.2">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;888888888888888888</text>
+    <text x="24" y="125.6">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88'&#160;_`88'_&#160;&#160;`88888</text>
+    <text x="24" y="134">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88&#160;88&#160;88&#160;88&#160;&#160;88888</text>
+    <text x="24" y="142.4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88_88_::_88_:88888</text>
+    <text x="24" y="150.8">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88:::,::,:::::8888</text>
+    <text x="24" y="159.2">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88`:::::::::'`8888</text>
+    <text x="24" y="167.6">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.88&#160;&#160;`::::'&#160;&#160;&#160;&#160;8:88.</text>
+    <text x="24" y="176">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8888&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`8:888.</text>
+    <text x="24" y="184.4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.8888'&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`888888.</text>
+    <text x="24" y="192.8">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.8888:..&#160;&#160;.::.&#160;&#160;...:'8888888:.</text>
+    <text x="24" y="201.2">&#160;&#160;&#160;&#160;&#160;&#160;&#160;.8888.'&#160;&#160;&#160;&#160;&#160;:'&#160;&#160;&#160;&#160;&#160;`'::`88:88888</text>
+    <text x="24" y="209.6">&#160;&#160;&#160;&#160;&#160;&#160;.8888&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;'&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;`.888:8888.</text>
+    <text x="24" y="218">&#160;&#160;&#160;&#160;&#160;888:8&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;888:88888</text>
+    <text x="24" y="226.4">&#160;&#160;&#160;.888:88&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;888:88888:</text>
+    <text x="24" y="234.8">&#160;&#160;&#160;8888888.&#160;&#160;&#160;&#160;&#160;&#160;&#160;::&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;88:888888</text>
+    <text x="24" y="243.2">&#160;&#160;&#160;`.::.888.&#160;&#160;&#160;&#160;&#160;&#160;::&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.88888888</text>
+    <text x="24" y="251.6">&#160;&#160;.::::::.888.&#160;&#160;&#160;&#160;::&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:::`8888'.:.</text>
+    <text x="24" y="260">&#160;::::::::::.888&#160;&#160;&#160;'&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.::::::::::::</text>
+    <text x="24" y="268.4">&#160;::::::::::::.8&#160;&#160;&#160;&#160;'&#160;&#160;&#160;&#160;&#160;&#160;.:8::::::::::::.</text>
+    <text x="24" y="276.8">.::::::::::::::.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.:888:::::::::::::</text>
+    <text x="24" y="285.2">:::::::::::::::88:.__..:88888:::::::::::'</text>
+    <text x="24" y="293.6">&#160;`'.:::::::::::88888888888.88:::::::::'</text>
+    <text x="24" y="302">&#160;&#160;&#160;&#160;&#160;&#160;&#160;`':::_:'&#160;--&#160;''&#160;-'-'&#160;`':_::::'`</text>
+  </g>
 
-  <!-- Informações estilo neofetch à direita -->
-  <text x="234" y="106" fill="#c084fc" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
-  <text x="234" y="122" fill="#4c1d95" font-family="monospace" font-size="13">────────────────────────</text>
+  <!-- Informações estilo neofetch à direita (cores Dracula) -->
+  <text x="256" y="112" fill="#bd93f9" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
+  <text x="256" y="128" fill="#6272a4" font-family="monospace" font-size="13">────────────────────────</text>
 
-  <text x="234" y="146" font-family="monospace" font-size="13">
-    <tspan fill="#c084fc" font-weight="bold">Host:      </tspan><tspan fill="#e2e8f0">UNIT — Computer Science (6th semester)</tspan>
+  <text x="256" y="152" font-family="monospace" font-size="13">
+    <tspan fill="#bd93f9" font-weight="bold">Host:      </tspan><tspan fill="#f8f8f2">UNIT — Computer Science (6th semester)</tspan>
   </text>
-  <text x="234" y="168" font-family="monospace" font-size="13">
-    <tspan fill="#38bdf8" font-weight="bold">Focus:     </tspan><tspan fill="#e2e8f0">Server Infrastructure &amp; Backend</tspan>
+  <text x="256" y="174" font-family="monospace" font-size="13">
+    <tspan fill="#8be9fd" font-weight="bold">Focus:     </tspan><tspan fill="#f8f8f2">Server Infrastructure &amp; Backend</tspan>
   </text>
-  <text x="234" y="190" font-family="monospace" font-size="13">
-    <tspan fill="#4ade80" font-weight="bold">OS:        </tspan><tspan fill="#e2e8f0">CachyOS (testing NixOS)</tspan>
+  <text x="256" y="196" font-family="monospace" font-size="13">
+    <tspan fill="#50fa7b" font-weight="bold">OS:        </tspan><tspan fill="#f8f8f2">CachyOS (testing NixOS)</tspan>
   </text>
-  <text x="234" y="212" font-family="monospace" font-size="13">
-    <tspan fill="#f472b6" font-weight="bold">Languages: </tspan><tspan fill="#e2e8f0">Portuguese (Native), English (Intermediate)</tspan>
+  <text x="256" y="218" font-family="monospace" font-size="13">
+    <tspan fill="#ff79c6" font-weight="bold">Languages: </tspan><tspan fill="#f8f8f2">Portuguese (Native), English (Intermediate)</tspan>
   </text>
-  <text x="234" y="234" font-family="monospace" font-size="13">
-    <tspan fill="#facc15" font-weight="bold">Hobbies:   </tspan><tspan fill="#e2e8f0">Gaming, Linux, side projects, guitar</tspan>
+  <text x="256" y="240" font-family="monospace" font-size="13">
+    <tspan fill="#f1fa8c" font-weight="bold">Hobbies:   </tspan><tspan fill="#f8f8f2">Gaming, Linux, side projects, guitar</tspan>
   </text>
 
-  <!-- Paleta de cores clássica do neofetch -->
-  <rect x="234" y="252" width="22" height="12" rx="2" fill="#1e1b4b"/>
-  <rect x="260" y="252" width="22" height="12" rx="2" fill="#6b21a8"/>
-  <rect x="286" y="252" width="22" height="12" rx="2" fill="#a855f7"/>
-  <rect x="312" y="252" width="22" height="12" rx="2" fill="#c084fc"/>
-  <rect x="338" y="252" width="22" height="12" rx="2" fill="#38bdf8"/>
-  <rect x="364" y="252" width="22" height="12" rx="2" fill="#4ade80"/>
-  <rect x="390" y="252" width="22" height="12" rx="2" fill="#f472b6"/>
-  <rect x="416" y="252" width="22" height="12" rx="2" fill="#f8fafc"/>
+  <!-- Paleta de cores do neofetch (Catppuccin base + Dracula accents) -->
+  <rect x="256" y="260" width="22" height="12" rx="2" fill="#181825"/>
+  <rect x="282" y="260" width="22" height="12" rx="2" fill="#44475a"/>
+  <rect x="308" y="260" width="22" height="12" rx="2" fill="#6272a4"/>
+  <rect x="334" y="260" width="22" height="12" rx="2" fill="#bd93f9"/>
+  <rect x="360" y="260" width="22" height="12" rx="2" fill="#8be9fd"/>
+  <rect x="386" y="260" width="22" height="12" rx="2" fill="#50fa7b"/>
+  <rect x="412" y="260" width="22" height="12" rx="2" fill="#ff79c6"/>
+  <rect x="438" y="260" width="22" height="12" rx="2" fill="#f1fa8c"/>
 
   <!-- Prompt final com cursor em bloco piscando -->
-  <text x="28" y="298" font-family="monospace" font-size="13.5">
-    <tspan fill="#4ade80" font-weight="bold">andrefelipe</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#c084fc" font-weight="bold">linux</tspan><tspan fill="#94a3b8">:~$ </tspan>
+  <text x="28" y="334" font-family="monospace" font-size="13.5">
+    <tspan fill="#50fa7b" font-weight="bold">andrefelipe</tspan><tspan fill="#6272a4">@</tspan><tspan fill="#bd93f9" font-weight="bold">linux</tspan><tspan fill="#6272a4">:~$ </tspan>
   </text>
-  <rect x="200" y="285" width="9" height="16" fill="#c084fc">
+  <rect x="200" y="321" width="9" height="16" fill="#bd93f9">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>
