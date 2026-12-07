@@ -36,3 +36,7 @@ I'm **André Felipe Costa Barreto**, a Computer Science student from Aracaju, SE
 <div align="left">
   <img src="https://skillicons.dev/icons?i=linux,docker,git,github,python,java&theme=dark" />
 </div>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=120&section=footer" />
