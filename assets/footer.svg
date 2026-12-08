@@ -1,0 +1,37 @@
+<svg width="800" height="105" viewBox="0 0 800 105" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="798" height="103" rx="10"/>
+    </clipPath>
+    <linearGradient id="fSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#181825"/>
+    </linearGradient>
+    <radialGradient id="auroraHalo" cx="50%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#00aa88" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#bd93f9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="800" height="105" fill="url(#fSky)"/>
+    <!-- Halo sutil de aurora nascendo atrás das montanhas -->
+    <rect width="800" height="105" fill="url(#auroraHalo)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Estrelas sutis -->
+    <g fill="#f8f8f2" opacity="0.5">
+      <circle cx="85" cy="22" r="1"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="290" cy="18" r="1.1"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="535" cy="20" r="1"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="715" cy="24" r="1.1"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="3.1s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- Montanhas em 2 camadas minimalistas -->
+    <path d="M0,105 L0,76 L110,56 L220,74 L350,48 L475,72 L610,52 L725,74 L800,60 L800,105 Z" fill="#181825"/>
+    <path d="M110,56 L220,74 L350,48 L475,72 L610,52 L725,74" fill="none" stroke="#59c8b2" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M0,105 L0,88 L170,74 L320,92 L495,70 L660,90 L800,76 L800,105 Z" fill="#11111b"/>
+  </g>
+
+  <rect x="1" y="1" width="798" height="103" rx="10" fill="none" stroke="#45475a" stroke-width="1.5"/>
+</svg>

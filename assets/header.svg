@@ -1,0 +1,140 @@
+<svg width="800" height="210" viewBox="0 0 800 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Céu noturno Catppuccin Mocha -->
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b14"/>
+      <stop offset="55%" stop-color="#181825"/>
+      <stop offset="100%" stop-color="#1e1e2e"/>
+    </linearGradient>
+
+    <!-- Clip arredondado da janela do banner -->
+    <clipPath id="bannerClip">
+      <rect x="1" y="1" width="798" height="208" rx="10"/>
+    </clipPath>
+
+    <!-- Máscara horizontal para os feixes surgirem e sumirem suavemente no horizonte -->
+    <linearGradient id="hFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="14%" stop-color="#ffffff"/>
+      <stop offset="86%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="horizonMask">
+      <rect width="800" height="210" fill="url(#hFade)"/>
+    </mask>
+
+    <!-- Cores do terminal (Catppuccin Mocha + Dracula + CachyOS) -->
+    <linearGradient id="rib1" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#50fa7b" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#00aa88" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#bd93f9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#bd93f9" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rib2" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8be9fd" stop-opacity="0.85"/>
+      <stop offset="32%" stop-color="#bd93f9" stop-opacity="0.55"/>
+      <stop offset="76%" stop-color="#6b21a8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rib3" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#59c8b2" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#00aa88" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#181825" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="edgeGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Céu noturno -->
+    <rect width="800" height="210" fill="url(#nightSky)"/>
+
+    <!-- Estrelas sutis -->
+    <g fill="#f8f8f2" opacity="0.65">
+      <circle cx="48" cy="28" r="1.1"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="135" cy="165" r="1"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="245" cy="34" r="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="410" cy="22" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="540" cy="182" r="1.1"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="660" cy="30" r="1"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="745" cy="155" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- 3 Feixes ondulados rotacionados em -9° -->
+    <g mask="url(#horizonMask)">
+      <g transform="rotate(-9 400 105)">
+        <!-- FEIXE 1 -->
+        <g filter="url(#softGlow)" opacity="0.9">
+          <path fill="url(#rib1)" d="M-240,66 C-40,12 140,104 360,48 C580,-8 780,76 1040,24 L1040,-34 C780,14 580,-52 360,0 C140,52 -40,-36 -240,14 Z">
+            <animate attributeName="d"
+              values="M-240,66 C-40,12 140,104 360,48 C580,-8 780,76 1040,24 L1040,-34 C780,14 580,-52 360,0 C140,52 -40,-36 -240,14 Z;
+                      M-240,42 C-20,96 160,12 380,66 C600,112 800,18 1040,56 L1040,-2 C800,-30 600,56 380,16 C160,-36 -20,42 -240,-8 Z;
+                      M-240,66 C-40,12 140,104 360,48 C580,-8 780,76 1040,24 L1040,-34 C780,14 580,-52 360,0 C140,52 -40,-36 -240,14 Z"
+              dur="13s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path filter="url(#edgeGlow)" fill="none" stroke="#50fa7b" stroke-width="2.8" stroke-opacity="0.8"
+          d="M-240,64 C-40,12 140,104 360,48 C580,-8 780,76 1040,24">
+          <animate attributeName="d"
+            values="M-240,64 C-40,12 140,104 360,48 C580,-8 780,76 1040,24;
+                    M-240,40 C-20,96 160,12 380,66 C600,112 800,18 1040,56;
+                    M-240,64 C-40,12 140,104 360,48 C580,-8 780,76 1040,24"
+            dur="13s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- FEIXE 2 -->
+        <g filter="url(#softGlow)" opacity="0.86">
+          <path fill="url(#rib2)" d="M-240,136 C-20,174 180,82 400,124 C620,166 800,80 1040,118 L1040,74 C800,40 620,120 400,82 C180,44 -20,130 -240,94 Z">
+            <animate attributeName="d"
+              values="M-240,136 C-20,174 180,82 400,124 C620,166 800,80 1040,118 L1040,74 C800,40 620,120 400,82 C180,44 -20,130 -240,94 Z;
+                      M-240,112 C0,78 200,162 420,106 C640,64 820,148 1040,98 L1040,58 C820,104 640,26 420,66 C200,120 0,40 -240,74 Z;
+                      M-240,136 C-20,174 180,82 400,124 C620,166 800,80 1040,118 L1040,74 C800,40 620,120 400,82 C180,44 -20,130 -240,94 Z"
+              dur="15s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path filter="url(#edgeGlow)" fill="none" stroke="#8be9fd" stroke-width="2.4" stroke-opacity="0.72"
+          d="M-240,134 C-20,174 180,82 400,124 C620,166 800,80 1040,118">
+          <animate attributeName="d"
+            values="M-240,134 C-20,174 180,82 400,124 C620,166 800,80 1040,118;
+                    M-240,110 C0,78 200,162 420,106 C640,64 820,148 1040,98;
+                    M-240,134 C-20,174 180,82 400,124 C620,166 800,80 1040,118"
+            dur="15s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- FEIXE 3 -->
+        <g filter="url(#softGlow)" opacity="0.82">
+          <path fill="url(#rib3)" d="M-240,198 C-10,164 210,212 430,178 C650,146 830,192 1040,166 L1040,134 C830,158 650,116 430,146 C210,180 -10,134 -240,168 Z">
+            <animate attributeName="d"
+              values="M-240,198 C-10,164 210,212 430,178 C650,146 830,192 1040,166 L1040,134 C830,158 650,116 430,146 C210,180 -10,134 -240,168 Z;
+                      M-240,180 C10,208 220,160 440,192 C660,210 840,156 1040,186 L1040,156 C840,126 660,180 440,162 C220,130 10,178 -240,150 Z;
+                      M-240,198 C-10,164 210,212 430,178 C650,146 830,192 1040,166 L1040,134 C830,158 650,116 430,146 C210,180 -10,134 -240,168 Z"
+              dur="12s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path filter="url(#edgeGlow)" fill="none" stroke="#59c8b2" stroke-width="2" stroke-opacity="0.68"
+          d="M-240,196 C-10,164 210,212 430,178 C650,146 830,192 1040,166">
+          <animate attributeName="d"
+            values="M-240,196 C-10,164 210,212 430,178 C650,146 830,192 1040,166;
+                    M-240,178 C10,208 220,160 440,192 C660,210 840,156 1040,186;
+                    M-240,196 C-10,164 210,212 430,178 C650,146 830,192 1040,166"
+            dur="12s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <!-- Texto principal com leve sombra para contraste -->
+    <text x="400" y="98" text-anchor="middle" fill="#0b0b14" opacity="0.7" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="1" dx="0" dy="2">andre felipe</text>
+    <text x="400" y="98" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="1">andre felipe</text>
+    <text x="400" y="132" text-anchor="middle" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="14">Server Infrastructure × Backend × Linux</text>
+  </g>
+
+  <!-- Borda sutil combinando com terminal.svg -->
+  <rect x="1" y="1" width="798" height="208" rx="10" fill="none" stroke="#45475a" stroke-width="1.5"/>
+</svg>
