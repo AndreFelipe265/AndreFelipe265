@@ -70,7 +70,7 @@
   <text x="256" y="122" fill="#6272a4" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">────────────────────────</text>
 
   <text x="256" y="146" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
-    <tspan fill="#bd93f9" font-weight="bold">Host:      </tspan><tspan fill="#f8f8f2">UNIT — Computer Science (6th semester)</tspan>
+    <tspan fill="#bd93f9" font-weight="bold">Host:      </tspan><tspan fill="#f8f8f2">UNIT — Computer Science (7th semester)</tspan>
   </text>
   <text x="256" y="168" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#8be9fd" font-weight="bold">Focus:     </tspan><tspan fill="#f8f8f2">Server Infrastructure &amp; Backend</tspan>

@@ -28,9 +28,10 @@ I'm **André Felipe**, based in Aracaju, SE.
 
 ### Tech Stack
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,python,java&theme=dark" />
-</div>
+<p align="center">
+  <img src="./cachyos-icon.svg" height="48" alt="CachyOS" />
+  <img src="https://skillicons.dev/icons?i=linux,python,java,js,nodejs,react,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
+</p>
 
 <br/>
 

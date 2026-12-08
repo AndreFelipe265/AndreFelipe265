@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <defs>
+    <linearGradient id="cachyIconGrad" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#59c8b2"/>
+      <stop offset="100%" stop-color="#00aa88"/>
+    </linearGradient>
+  </defs>
+  <!-- Logo geométrico estilo CachyOS -->
+  <path d="M84 56H170L148 92H104L78 128L104 164H186L164 200H84L38 128L84 56Z" fill="url(#cachyIconGrad)"/>
+  <circle cx="192" cy="76" r="10" fill="#59c8b2"/>
+  <circle cx="176" cy="114" r="14" fill="#00aa88"/>
+  <circle cx="206" cy="144" r="18" fill="#59c8b2"/>
+</svg>
