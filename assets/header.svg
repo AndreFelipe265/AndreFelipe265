@@ -1,9 +1,8 @@
 <svg width="800" height="210" viewBox="0 0 800 210" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Céu noturno Catppuccin Mocha -->
+    <!-- Céu noturno idêntico ao fundo do terminal (Catppuccin Mocha Mantle -> Base) -->
     <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0b0b14"/>
-      <stop offset="55%" stop-color="#181825"/>
+      <stop offset="0%" stop-color="#181825"/>
       <stop offset="100%" stop-color="#1e1e2e"/>
     </linearGradient>
 
@@ -23,24 +22,24 @@
       <rect width="800" height="210" fill="url(#hFade)"/>
     </mask>
 
-    <!-- Cores do terminal (Catppuccin Mocha + Dracula + CachyOS) -->
+    <!-- Cores exatas do terminal (Catppuccin Mocha + Dracula + CachyOS) com intensidade equilibrada -->
     <linearGradient id="rib1" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#50fa7b" stop-opacity="0.9"/>
-      <stop offset="28%" stop-color="#00aa88" stop-opacity="0.6"/>
-      <stop offset="70%" stop-color="#bd93f9" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#bd93f9" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00aa88" stop-opacity="0.65"/>
+      <stop offset="32%" stop-color="#59c8b2" stop-opacity="0.38"/>
+      <stop offset="72%" stop-color="#bd93f9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="rib2" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#8be9fd" stop-opacity="0.85"/>
-      <stop offset="32%" stop-color="#bd93f9" stop-opacity="0.55"/>
-      <stop offset="76%" stop-color="#6b21a8" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#bd93f9" stop-opacity="0.62"/>
+      <stop offset="36%" stop-color="#6b21a8" stop-opacity="0.38"/>
+      <stop offset="78%" stop-color="#8be9fd" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="rib3" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#59c8b2" stop-opacity="0.82"/>
-      <stop offset="45%" stop-color="#00aa88" stop-opacity="0.38"/>
+      <stop offset="0%" stop-color="#00aa88" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#bd93f9" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#181825" stop-opacity="0"/>
     </linearGradient>
 
@@ -71,7 +70,7 @@
     <g mask="url(#horizonMask)">
       <g transform="rotate(-9 400 105)">
         <!-- FEIXE 1 -->
-        <g filter="url(#softGlow)" opacity="0.9">
+        <g filter="url(#softGlow)" opacity="0.68">
           <path fill="url(#rib1)" d="M-240,66 C-40,12 140,104 360,48 C580,-8 780,76 1040,24 L1040,-34 C780,14 580,-52 360,0 C140,52 -40,-36 -240,14 Z">
             <animate attributeName="d"
               values="M-240,66 C-40,12 140,104 360,48 C580,-8 780,76 1040,24 L1040,-34 C780,14 580,-52 360,0 C140,52 -40,-36 -240,14 Z;
@@ -80,7 +79,7 @@
               dur="13s" repeatCount="indefinite"/>
           </path>
         </g>
-        <path filter="url(#edgeGlow)" fill="none" stroke="#50fa7b" stroke-width="2.8" stroke-opacity="0.8"
+        <path filter="url(#edgeGlow)" fill="none" stroke="#50fa7b" stroke-width="2" stroke-opacity="0.48"
           d="M-240,64 C-40,12 140,104 360,48 C580,-8 780,76 1040,24">
           <animate attributeName="d"
             values="M-240,64 C-40,12 140,104 360,48 C580,-8 780,76 1040,24;
@@ -90,7 +89,7 @@
         </path>
 
         <!-- FEIXE 2 -->
-        <g filter="url(#softGlow)" opacity="0.86">
+        <g filter="url(#softGlow)" opacity="0.65">
           <path fill="url(#rib2)" d="M-240,136 C-20,174 180,82 400,124 C620,166 800,80 1040,118 L1040,74 C800,40 620,120 400,82 C180,44 -20,130 -240,94 Z">
             <animate attributeName="d"
               values="M-240,136 C-20,174 180,82 400,124 C620,166 800,80 1040,118 L1040,74 C800,40 620,120 400,82 C180,44 -20,130 -240,94 Z;
@@ -99,7 +98,7 @@
               dur="15s" repeatCount="indefinite"/>
           </path>
         </g>
-        <path filter="url(#edgeGlow)" fill="none" stroke="#8be9fd" stroke-width="2.4" stroke-opacity="0.72"
+        <path filter="url(#edgeGlow)" fill="none" stroke="#bd93f9" stroke-width="1.8" stroke-opacity="0.45"
           d="M-240,134 C-20,174 180,82 400,124 C620,166 800,80 1040,118">
           <animate attributeName="d"
             values="M-240,134 C-20,174 180,82 400,124 C620,166 800,80 1040,118;
@@ -109,7 +108,7 @@
         </path>
 
         <!-- FEIXE 3 -->
-        <g filter="url(#softGlow)" opacity="0.82">
+        <g filter="url(#softGlow)" opacity="0.6">
           <path fill="url(#rib3)" d="M-240,198 C-10,164 210,212 430,178 C650,146 830,192 1040,166 L1040,134 C830,158 650,116 430,146 C210,180 -10,134 -240,168 Z">
             <animate attributeName="d"
               values="M-240,198 C-10,164 210,212 430,178 C650,146 830,192 1040,166 L1040,134 C830,158 650,116 430,146 C210,180 -10,134 -240,168 Z;
@@ -118,7 +117,7 @@
               dur="12s" repeatCount="indefinite"/>
           </path>
         </g>
-        <path filter="url(#edgeGlow)" fill="none" stroke="#59c8b2" stroke-width="2" stroke-opacity="0.68"
+        <path filter="url(#edgeGlow)" fill="none" stroke="#8be9fd" stroke-width="1.6" stroke-opacity="0.4"
           d="M-240,196 C-10,164 210,212 430,178 C650,146 830,192 1040,166">
           <animate attributeName="d"
             values="M-240,196 C-10,164 210,212 430,178 C650,146 830,192 1040,166;
