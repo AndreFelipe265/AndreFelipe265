@@ -17,11 +17,16 @@
       <stop offset="65%" stop-color="#8be9fd" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="shootGradL" x1="100%" y1="0%" x2="0%" y2="0%">
+    <linearGradient id="shootGradG" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#50fa7b" stop-opacity="0"/>
       <stop offset="65%" stop-color="#8be9fd" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
     </linearGradient>
+    <!-- Estrela simples e pequena (4 pontas) para a ponta dos cometas -->
+    <g id="cometStar">
+      <circle cx="0" cy="0" r="2.6" fill="#8be9fd" opacity="0.45"/>
+      <path d="M0,-4.5 L0.9,-0.9 L4.5,0 L0.9,0.9 L0,4.5 L-0.9,0.9 L-4.5,0 L-0.9,-0.9 Z" fill="#ffffff"/>
+    </g>
   </defs>
 
   <g clip-path="url(#footerClip)">
@@ -46,26 +51,26 @@
       <circle cx="768" cy="36" r="0.9" fill="#bd93f9"><animate attributeName="opacity" values="0.65;0.15;0.65" dur="2.7s" begin="1.7s" repeatCount="indefinite"/></circle>
     </g>
 
-    <!-- Estrelas cadentes ocasionais em cantos e ciclos diferentes (9s, 13s, 17s) -->
-    <!-- Cadente 1: canto esquerdo descendo para a direita -->
+    <!-- Estrelas cadentes ocasionais (sempre da esquerda para a direita, em regiões e ciclos diferentes) -->
+    <!-- Cometa 1: lado esquerdo -->
     <g opacity="0">
-      <line x1="0" y1="0" x2="72" y2="18" stroke="url(#shootGradR)" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="72" cy="18" r="1.8" fill="#ffffff"/>
-      <animateTransform attributeName="transform" type="translate" values="30 6; 210 52; 210 52" keyTimes="0; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="72" y2="18" stroke="url(#shootGradR)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#cometStar" x="72" y="18"/>
+      <animateTransform attributeName="transform" type="translate" values="20 6; 205 52; 205 52" keyTimes="0; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.015; 0.065; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
     </g>
-    <!-- Cadente 2: canto direito descendo para a esquerda -->
+    <!-- Cometa 2: lado direito (também caindo da esquerda para a direita) -->
     <g opacity="0">
-      <line x1="72" y1="0" x2="0" y2="20" stroke="url(#shootGradL)" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="0" cy="20" r="1.8" fill="#ffffff"/>
-      <animateTransform attributeName="transform" type="translate" values="690 4; 510 54; 510 54" keyTimes="0; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="70" y2="17" stroke="url(#shootGradG)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#cometStar" x="70" y="17"/>
+      <animateTransform attributeName="transform" type="translate" values="510 5; 695 50; 695 50" keyTimes="0; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.012; 0.05; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
     </g>
-    <!-- Cadente 3: centro-esquerda descendo suave para a direita -->
+    <!-- Cometa 3: centro -->
     <g opacity="0">
-      <line x1="0" y1="0" x2="64" y2="14" stroke="url(#shootGradR)" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="64" cy="14" r="1.6" fill="#ffffff"/>
-      <animateTransform attributeName="transform" type="translate" values="280 4; 455 44; 455 44" keyTimes="0; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="64" y2="15" stroke="url(#shootGradR)" stroke-width="1.7" stroke-linecap="round"/>
+      <use href="#cometStar" x="64" y="15"/>
+      <animateTransform attributeName="transform" type="translate" values="265 4; 445 46; 445 46" keyTimes="0; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.01; 0.04; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
     </g>
     <!-- Montanhas em 2 camadas minimalistas -->
