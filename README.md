@@ -35,7 +35,7 @@
 ### 🎧 In My Headphones
 
 <p align="left">
-  <a href="https://open.spotify.com/user/oc7kqp3qckf88u63xrcmdwzqe"><img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=oc7kqp3qckf88u63xrcmdwzqe&bg_color=1e1e2e&text_color=f8f8f2&artist_color=bd93f9&meta_color=6272a4&accent_color=bd93f9&logo_color=bd93f9&radius=8&width=520&count=6&album=1&duration=1&footer=wave" alt="Spotify Recently Played" /></a>
+  <a href="https://open.spotify.com/user/oc7kqp3qckf88u63xrcmdwzqe"><img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=oc7kqp3qckf88u63xrcmdwzqe&theme=dracula&count=6&width=520&radius=8&duration=1&album=1&footer=wave&bg_color=181825&text_color=f8f8f2&artist_color=bd93f9&meta_color=59c8b2&accent_color=00aa88&logo_color=bd93f9" alt="Spotify Recently Played" /></a>
 </p>
 
 > *High gain guitars & late-night configs.*
