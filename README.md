@@ -23,7 +23,7 @@
 
 ---
 
-### Tech Stack
+### `~/stack`
 
 <p align="left">
   <img src="./assets/cachyos-icon.svg" height="48" alt="CachyOS" />
