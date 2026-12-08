@@ -1,9 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=250&section=header&text=andre%20felipe&fontColor=ffffff&fontSize=46&fontAlign=50&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=250&section=header&text=andre%20felipe&fontColor=ffffff&fontSize=46&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=Server%20Infrastructure%20%C3%97%20Backend%20%C3%97%20Linux&descSize=17&descAlignY=57" />
 
-### Backend & Server Infrastructure Enthusiast
-*Building, breaking, and learning how systems work under the hood.*
+<p align="center">
+  <img width="100%" src="./typing.svg" alt="Typing Subtitle" />
+</p>
 
 <p>
   <a href="mailto:felipebarreto.gly@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=c084fc" alt="Email" /></a>
@@ -15,11 +16,6 @@
 
 ---
 
-### About Me
-
-I'm **André Felipe**, based in Aracaju, SE.  
-*Somewhere between keeping systems alive and turning up the gain. Always learning, breaking things on purpose, and chasing projects that keep my curiosity loud.*
-
 <p align="center">
   <img width="100%" src="./terminal.svg" alt="Terminal Neofetch" />
 </p>
@@ -28,10 +24,16 @@ I'm **André Felipe**, based in Aracaju, SE.
 
 ### Tech Stack
 
-<p align="center">
+<p align="left">
   <img src="./cachyos-icon.svg" height="48" alt="CachyOS" />
   <img src="https://skillicons.dev/icons?i=linux,python,java,js,nodejs,react,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
+
+---
+
+### 🎧 In My Headphones
+
+<!-- Spotify card em breve -->
 
 <br/>
 

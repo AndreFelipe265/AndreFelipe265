@@ -1,0 +1,49 @@
+<svg width="800" height="44" viewBox="0 0 800 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip1">
+      <rect x="88" y="0" width="0" height="44">
+        <animate attributeName="width" values="0; 628; 628; 0" keyTimes="0; 0.1467; 0.3333; 1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="179" y="0" width="0" height="44">
+        <animate attributeName="width" values="0; 0; 446; 446; 0" keyTimes="0; 0.3333; 0.4667; 0.6667; 1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="198" y="0" width="0" height="44">
+        <animate attributeName="width" values="0; 0; 407; 407" keyTimes="0; 0.6667; 0.7867; 1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Frase 1 -->
+  <g opacity="1">
+    <animate attributeName="opacity" values="1; 0" keyTimes="0; 0.3333" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <text x="88" y="28" textLength="624" lengthAdjust="spacing" clip-path="url(#clip1)" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="500">Building, breaking, and learning how systems work under the hood.</text>
+    <text x="88" y="28" fill="#50fa7b" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="bold">_
+      <animate attributeName="x" values="88; 714; 714; 88" keyTimes="0; 0.1467; 0.3333; 1" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1; 0; 1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Frase 2 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0; 1; 0" keyTimes="0; 0.3333; 0.6667" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <text x="179" y="28" textLength="442" lengthAdjust="spacing" clip-path="url(#clip2)" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="500">Keeping systems alive and turning up the gain.</text>
+    <text x="179" y="28" fill="#50fa7b" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="bold">_
+      <animate attributeName="x" values="179; 179; 623; 623; 179" keyTimes="0; 0.3333; 0.4667; 0.6667; 1" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1; 0; 1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Frase 3 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0; 1" keyTimes="0; 0.6667" calcMode="discrete" dur="15s" repeatCount="indefinite"/>
+    <text x="198" y="28" textLength="403" lengthAdjust="spacing" clip-path="url(#clip3)" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="500">Powered by CachyOS, coffee, and curiosity.</text>
+    <text x="198" y="28" fill="#50fa7b" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="16" font-weight="bold">_
+      <animate attributeName="x" values="198; 198; 603; 603" keyTimes="0; 0.6667; 0.7867; 1" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1; 0; 1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
