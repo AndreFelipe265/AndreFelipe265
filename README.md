@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:3b0764,100:581c87&height=250&section=header&text=andre%20felipe&fontColor=ffffff&fontSize=46&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=Server%20Infrastructure%20%C3%97%20Backend%20%C3%97%20Linux&descSize=17&descAlignY=57" />
 
 <p align="center">
-  <img width="100%" src="./typing.svg" alt="Typing Subtitle" />
+  <img width="100%" src="./assets/typing.svg" alt="Typing Subtitle" />
 </p>
 
 <p>
@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <img width="100%" src="./terminal.svg" alt="Terminal Neofetch" />
+  <img width="100%" src="./assets/terminal.svg" alt="Terminal Neofetch" />
 </p>
 
 ---
@@ -25,7 +25,7 @@
 ### Tech Stack
 
 <p align="left">
-  <img src="./cachyos-icon.svg" height="48" alt="CachyOS" />
+  <img src="./assets/cachyos-icon.svg" height="48" alt="CachyOS" />
   <img src="https://skillicons.dev/icons?i=linux,python,java,js,nodejs,react,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
