@@ -20,7 +20,7 @@
   <line x1="2" y1="36" x2="798" y2="36" stroke="#bd93f9" stroke-width="1.2" opacity="0.6"/>
 
   <!-- Título da janela -->
-  <text x="400" y="23" text-anchor="middle" fill="#bd93f9" font-family="monospace" font-size="12">andrefelipe@linux: ~</text>
+  <text x="400" y="23" text-anchor="middle" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="12">andrefelipe@linux: ~</text>
 
   <!-- Botões da janela KDE Breeze à direita (Minimizar, Maximizar, Fechar) -->
   <path d="M717 16.5L722 21.5L727 16.5" stroke="#cdd6f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -29,7 +29,7 @@
   <path d="M770 15L778 23M778 15L770 23" stroke="#f8f8f2" stroke-width="1.6" stroke-linecap="round"/>
 
   <!-- Comando neofetch (cores Dracula) -->
-  <text x="28" y="66" font-family="monospace" font-size="13.5">
+  <text x="28" y="66" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13.5">
     <tspan fill="#50fa7b" font-weight="bold">andrefelipe</tspan><tspan fill="#6272a4">@</tspan><tspan fill="#bd93f9" font-weight="bold">linux</tspan><tspan fill="#6272a4">:~$ </tspan><tspan fill="#f8f8f2">neofetch</tspan>
   </text>
 
@@ -66,22 +66,22 @@
   </svg>
 
   <!-- Informações estilo neofetch à direita (cores Dracula) -->
-  <text x="256" y="106" fill="#bd93f9" font-family="monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
-  <text x="256" y="122" fill="#6272a4" font-family="monospace" font-size="13">────────────────────────</text>
+  <text x="256" y="106" fill="#bd93f9" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="14" font-weight="bold">andrefelipe@dev</text>
+  <text x="256" y="122" fill="#6272a4" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">────────────────────────</text>
 
-  <text x="256" y="146" font-family="monospace" font-size="13">
+  <text x="256" y="146" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#bd93f9" font-weight="bold">Host:      </tspan><tspan fill="#f8f8f2">UNIT — Computer Science (6th semester)</tspan>
   </text>
-  <text x="256" y="168" font-family="monospace" font-size="13">
+  <text x="256" y="168" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#8be9fd" font-weight="bold">Focus:     </tspan><tspan fill="#f8f8f2">Server Infrastructure &amp; Backend</tspan>
   </text>
-  <text x="256" y="190" font-family="monospace" font-size="13">
+  <text x="256" y="190" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#50fa7b" font-weight="bold">OS:        </tspan><tspan fill="#f8f8f2">CachyOS (testing NixOS)</tspan>
   </text>
-  <text x="256" y="212" font-family="monospace" font-size="13">
+  <text x="256" y="212" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#ff79c6" font-weight="bold">Languages: </tspan><tspan fill="#f8f8f2">Portuguese (Native), English (Intermediate)</tspan>
   </text>
-  <text x="256" y="234" font-family="monospace" font-size="13">
+  <text x="256" y="234" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13">
     <tspan fill="#f1fa8c" font-weight="bold">Hobbies:   </tspan><tspan fill="#f8f8f2">Gaming, Linux, side projects, guitar</tspan>
   </text>
 
@@ -96,7 +96,7 @@
   <rect x="438" y="252" width="22" height="12" rx="2" fill="#f1fa8c"/>
 
   <!-- Prompt final com cursor em bloco piscando -->
-  <text x="28" y="298" font-family="monospace" font-size="13.5">
+  <text x="28" y="298" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="13.5">
     <tspan fill="#50fa7b" font-weight="bold">andrefelipe</tspan><tspan fill="#6272a4">@</tspan><tspan fill="#bd93f9" font-weight="bold">linux</tspan><tspan fill="#6272a4">:~$ </tspan>
   </text>
   <rect x="200" y="285" width="9" height="16" fill="#bd93f9">
