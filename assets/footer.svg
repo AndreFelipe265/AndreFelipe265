@@ -1,25 +1,25 @@
-<svg width="800" height="125" viewBox="0 0 800 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="800" height="170" viewBox="0 0 800 170" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="footerClip">
-      <rect x="1" y="1" width="798" height="123" rx="10"/>
+      <rect x="1" y="1" width="798" height="168" rx="10"/>
     </clipPath>
     <linearGradient id="fSky" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#0b0b14"/>
       <stop offset="100%" stop-color="#181825"/>
     </linearGradient>
     <!-- Brilho forte da aurora atrás das montanhas -->
-    <radialGradient id="glowCenter" cx="50%" cy="84%" r="58%">
+    <radialGradient id="glowCenter" cx="50%" cy="82%" r="58%">
       <stop offset="0%" stop-color="#50fa7b" stop-opacity="0.62"/>
       <stop offset="30%" stop-color="#00aa88" stop-opacity="0.48"/>
       <stop offset="65%" stop-color="#bd93f9" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#0b0b14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowLeft" cx="20%" cy="88%" r="40%">
+    <radialGradient id="glowLeft" cx="20%" cy="86%" r="40%">
       <stop offset="0%" stop-color="#bd93f9" stop-opacity="0.48"/>
       <stop offset="55%" stop-color="#6b21a8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#0b0b14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowRight" cx="80%" cy="85%" r="38%">
+    <radialGradient id="glowRight" cx="80%" cy="84%" r="38%">
       <stop offset="0%" stop-color="#8be9fd" stop-opacity="0.4"/>
       <stop offset="55%" stop-color="#00aa88" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#0b0b14" stop-opacity="0"/>
@@ -42,59 +42,63 @@
   </defs>
 
   <g clip-path="url(#footerClip)">
-    <rect width="800" height="125" fill="url(#fSky)"/>
+    <rect width="800" height="170" fill="url(#fSky)"/>
 
     <!-- Brilho da aurora atrás do desfiladeiro -->
-    <rect width="800" height="125" fill="url(#glowLeft)"/>
-    <rect width="800" height="125" fill="url(#glowRight)"/>
-    <rect width="800" height="125" fill="url(#glowCenter)">
+    <rect width="800" height="170" fill="url(#glowLeft)"/>
+    <rect width="800" height="170" fill="url(#glowRight)"/>
+    <rect width="800" height="170" fill="url(#glowCenter)">
       <animate attributeName="opacity" values="0.72;1;0.72" dur="5.5s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Estrelas espalhadas de forma orgânica pelo céu -->
+    <!-- Estrelas espalhadas de forma orgânica pelo céu mais alto -->
     <g fill="#f8f8f2" opacity="0.65">
-      <circle cx="46" cy="14" r="0.9"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
-      <circle cx="112" cy="34" r="1.2" fill="#bd93f9"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
-      <circle cx="188" cy="18" r="0.8"><animate attributeName="opacity" values="0.15;0.8;0.15" dur="4.1s" begin="1.1s" repeatCount="indefinite"/></circle>
-      <circle cx="256" cy="46" r="1.0" fill="#8be9fd"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" begin="0.7s" repeatCount="indefinite"/></circle>
-      <circle cx="332" cy="12" r="1.3"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.9s" begin="1.5s" repeatCount="indefinite"/></circle>
-      <circle cx="410" cy="30" r="0.8"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.8s" begin="0.2s" repeatCount="indefinite"/></circle>
-      <circle cx="482" cy="15" r="1.1" fill="#bd93f9"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.5s" begin="1.9s" repeatCount="indefinite"/></circle>
-      <circle cx="548" cy="42" r="0.9"><animate attributeName="opacity" values="0.75;0.2;0.75" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></circle>
-      <circle cx="622" cy="20" r="1.3" fill="#8be9fd"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.3s" begin="0.5s" repeatCount="indefinite"/></circle>
-      <circle cx="692" cy="36" r="0.8"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.1s" begin="1.3s" repeatCount="indefinite"/></circle>
-      <circle cx="748" cy="13" r="1.1"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle>
-      <circle cx="776" cy="32" r="0.9" fill="#bd93f9"><animate attributeName="opacity" values="0.65;0.15;0.65" dur="2.7s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="42" cy="18" r="0.9"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="96" cy="64" r="1.2" fill="#bd93f9"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+      <circle cx="158" cy="28" r="0.8"><animate attributeName="opacity" values="0.15;0.8;0.15" dur="4.1s" begin="1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="226" cy="78" r="1.0" fill="#8be9fd"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+      <circle cx="292" cy="16" r="1.3"><animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.9s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="358" cy="54" r="0.9"><animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.8s" begin="0.2s" repeatCount="indefinite"/></circle>
+      <circle cx="422" cy="24" r="1.1" fill="#bd93f9"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.5s" begin="1.9s" repeatCount="indefinite"/></circle>
+      <circle cx="486" cy="72" r="0.9"><animate attributeName="opacity" values="0.75;0.2;0.75" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="548" cy="36" r="1.3" fill="#8be9fd"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="4.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="618" cy="18" r="0.8"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.1s" begin="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="678" cy="62" r="1.1"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle>
+      <circle cx="732" cy="22" r="1.0" fill="#bd93f9"><animate attributeName="opacity" values="0.65;0.15;0.65" dur="2.7s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="774" cy="52" r="0.9"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.9s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <circle cx="318" cy="86" r="0.8" fill="#8be9fd"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="3.0s" begin="1.2s" repeatCount="indefinite"/></circle>
     </g>
 
-    <!-- Estrelas cadentes ocasionais (sempre da esquerda para a direita, em regiões e ciclos diferentes) -->
+    <!-- Estrelas cadentes ocasionais (sempre da esquerda para a direita, ajustadas para o céu de 170px) -->
     <!-- Cometa 1: lado esquerdo -->
     <g opacity="0">
-      <line x1="0" y1="0" x2="72" y2="18" stroke="url(#shootGradR)" stroke-width="1.9" stroke-linecap="round"/>
-      <use href="#cometStar" x="72" y="18"/>
-      <animateTransform attributeName="transform" type="translate" values="20 6; 205 52; 205 52" keyTimes="0; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="76" y2="20" stroke="url(#shootGradR)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#cometStar" x="76" y="20"/>
+      <animateTransform attributeName="transform" type="translate" values="18 10; 225 66; 225 66" keyTimes="0; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.015; 0.065; 0.09; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
     </g>
     <!-- Cometa 2: lado direito -->
     <g opacity="0">
-      <line x1="0" y1="0" x2="70" y2="17" stroke="url(#shootGradG)" stroke-width="1.9" stroke-linecap="round"/>
-      <use href="#cometStar" x="70" y="17"/>
-      <animateTransform attributeName="transform" type="translate" values="510 5; 695 50; 695 50" keyTimes="0; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="74" y2="19" stroke="url(#shootGradG)" stroke-width="1.9" stroke-linecap="round"/>
+      <use href="#cometStar" x="74" y="19"/>
+      <animateTransform attributeName="transform" type="translate" values="495 14; 700 68; 700 68" keyTimes="0; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.012; 0.05; 0.07; 1" dur="13s" begin="5.5s" repeatCount="indefinite"/>
     </g>
     <!-- Cometa 3: centro -->
     <g opacity="0">
-      <line x1="0" y1="0" x2="64" y2="15" stroke="url(#shootGradR)" stroke-width="1.7" stroke-linecap="round"/>
-      <use href="#cometStar" x="64" y="15"/>
-      <animateTransform attributeName="transform" type="translate" values="265 4; 445 46; 445 46" keyTimes="0; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="68" y2="17" stroke="url(#shootGradR)" stroke-width="1.7" stroke-linecap="round"/>
+      <use href="#cometStar" x="68" y="17"/>
+      <animateTransform attributeName="transform" type="translate" values="250 8; 460 62; 460 62" keyTimes="0; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0; 1; 1; 0; 0" keyTimes="0; 0.01; 0.04; 0.055; 1" dur="17s" begin="10s" repeatCount="indefinite"/>
     </g>
 
-    <!-- Desfiladeiro / Fjord: serra distante recortada + penhascos irregulares nas bordas -->
-    <path d="M0,125 L0,64 L42,56 L86,68 L138,50 L182,72 L236,84 L288,78 L336,88 L384,80 L432,86 L482,76 L534,86 L588,70 L638,52 L688,64 L738,48 L774,58 L800,54 L800,125 Z" fill="#1c1c2e"/>
-    <path d="M138,50 L182,72 L236,84 M588,70 L638,52 L688,64 L738,48" fill="none" stroke="#bd93f9" stroke-opacity="0.38" stroke-width="1.1"/>
-    <path d="M0,125 L0,76 L58,72 L104,88 L158,84 L214,104 L282,110 L358,104 L434,112 L512,104 L578,108 L636,88 L692,80 L748,72 L800,78 L800,125 Z" fill="#11111b"/>
+    <!-- Desfiladeiro / Fjord posicionado na base dos 170px -->
+    <g transform="translate(0, 45)">
+      <path d="M0,125 L0,64 L42,56 L86,68 L138,50 L182,72 L236,84 L288,78 L336,88 L384,80 L432,86 L482,76 L534,86 L588,70 L638,52 L688,64 L738,48 L774,58 L800,54 L800,125 Z" fill="#1c1c2e"/>
+      <path d="M138,50 L182,72 L236,84 M588,70 L638,52 L688,64 L738,48" fill="none" stroke="#bd93f9" stroke-opacity="0.38" stroke-width="1.1"/>
+      <path d="M0,125 L0,76 L58,72 L104,88 L158,84 L214,104 L282,110 L358,104 L434,112 L512,104 L578,108 L636,88 L692,80 L748,72 L800,78 L800,125 Z" fill="#11111b"/>
+    </g>
   </g>
 
-  <rect x="1" y="1" width="798" height="123" rx="10" fill="none" stroke="#45475a" stroke-width="1.5"/>
+  <rect x="1" y="1" width="798" height="168" rx="10" fill="none" stroke="#45475a" stroke-width="1.5"/>
 </svg>
