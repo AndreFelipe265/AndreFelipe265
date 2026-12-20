@@ -15,13 +15,27 @@
 
 </div>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
 <p align="center">
   <img width="100%" src="./assets/terminal.svg" alt="Terminal Neofetch" />
 </p>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
+
+### `~/pet`
+
+<p align="center">
+  <img width="100%" src="./assets/pet.svg" alt="Ziggy Reactive Pet" />
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
 ### `~/stack`
 
@@ -30,7 +44,9 @@
   <img src="https://skillicons.dev/icons?i=linux,python,java,js,nodejs,react,mysql,git,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
----
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
 
 ### `~/music`
 

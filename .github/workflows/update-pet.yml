@@ -1,0 +1,56 @@
+name: Update Ziggy Pet
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      mood:
+        description: "Ziggy mood (auto detects from GitHub activity)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - happy
+          - party
+          - alert
+          - sleep
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-state
+  cancel-in-progress: false
+
+jobs:
+  update-ziggy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate assets/pet.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_MOOD: ${{ inputs.mood || 'auto' }}
+        run: python3 scripts/update_pet.py
+
+      - name: Commit and push if pet.svg changed
+        run: |
+          if git diff --quiet assets/pet.svg; then
+            echo "No changes to assets/pet.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pet.svg
+          git commit -m "chore(pet): update ziggy status [skip ci]"
+          git pull --rebase origin main
+          git push
