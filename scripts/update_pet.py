@@ -214,61 +214,154 @@ def build_ziggy_svg(mood: str, detail: str) -> str:
     safe_badge = html.escape(cfg["badge"])
 
     if mood == "happy":
-        eyes_svg = """
-      <rect x="76" y="78" width="8" height="8" fill="#50fa7b">
-        <animate attributeName="height" values="8;8;1;8" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
-      </rect>
-      <rect x="104" y="78" width="8" height="8" fill="#50fa7b">
-        <animate attributeName="height" values="8;8;1;8" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
-      </rect>"""
-        extra_svg = f"""
-    <!-- Mini CachyOS laptop + floating code glyph -->
-    <rect x="116" y="102" width="36" height="22" rx="2" fill="#313244" stroke="#00aa88" stroke-width="1.5"/>
-    <circle cx="134" cy="113" r="4" fill="#59c8b2">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.5s" repeatCount="indefinite"/>
+        sprite_svg = f"""
+    <!-- Desk -->
+    <rect x="30" y="126" width="130" height="4" rx="2" fill="#313244"/>
+    <!-- Wagging tail -->
+    <g>
+      <path d="M48 118 C33 116 31 98 40 93" stroke="#bd93f9" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <animateTransform attributeName="transform" type="rotate" values="-5 48 118; 7 48 118; -5 48 118" dur="1.8s" repeatCount="indefinite"/>
+    </g>
+    <!-- Body seated in 3/4 profile facing laptop -->
+    <rect x="46" y="93" width="50" height="33" rx="10" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+    <polygon points="51,48 50,62 63,59" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+    <polygon points="94,48 95,62 82,59" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+    <rect x="48" y="59" width="50" height="35" rx="7" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+    <line x1="39" y1="78" x2="48" y2="79" stroke="#6272a4" stroke-width="1.8"/>
+    <line x1="39" y1="83" x2="48" y2="82" stroke="#6272a4" stroke-width="1.8"/>
+    <line x1="98" y1="79" x2="105" y2="78" stroke="#6272a4" stroke-width="1.8"/>
+    <line x1="98" y1="82" x2="105" y2="83" stroke="#6272a4" stroke-width="1.8"/>
+    <rect x="64" y="72" width="7" height="8" fill="#50fa7b">
+      <animate attributeName="height" values="8;8;1;8" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="84" y="72" width="7" height="8" fill="#50fa7b">
+      <animate attributeName="height" values="8;8;1;8" keyTimes="0;0.9;0.95;1" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="76" y="82" width="5" height="3.5" rx="1" fill="#ff79c6"/>
+    <!-- Typing paws -->
+    <rect x="98" y="114" width="14" height="7" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8">
+      <animate attributeName="y" values="113;119;113" dur="0.36s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="85" y="119" width="14" height="7" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8">
+      <animate attributeName="y" values="119;113;119" dur="0.36s" repeatCount="indefinite"/>
+    </rect>
+    <!-- CachyOS laptop -->
+    <rect x="96" y="122" width="42" height="4" rx="1.5" fill="#45475a"/>
+    <polygon points="130,125 138,93 156,93 148,125" fill="#242938" stroke="#00aa88" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="143" cy="109" r="3.2" fill="#59c8b2">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite"/>
     </circle>
-    <rect x="110" y="124" width="46" height="4" rx="1" fill="#45475a"/>
-    <text x="145" y="64" fill="#50fa7b" font-family="{MONO_FONT}" font-size="12" font-weight="bold">&lt;/&gt;
-      <animate attributeName="y" values="68;52;68" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+    <text x="114" y="68" fill="#50fa7b" font-family="{MONO_FONT}" font-size="12" font-weight="bold">&lt;/&gt;
+      <animate attributeName="y" values="72;54;72" dur="2.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="2.3s" repeatCount="indefinite"/>
     </text>"""
     elif mood == "party":
-        eyes_svg = """
-      <path d="M75 84 L80 78 L85 84" stroke="#f1fa8c" stroke-width="3" fill="none" stroke-linecap="square"/>
-      <path d="M103 84 L108 78 L113 84" stroke="#f1fa8c" stroke-width="3" fill="none" stroke-linecap="square"/>"""
-        extra_svg = """
-    <!-- Party hat + falling confetti -->
-    <polygon points="94,38 82,60 106,60" fill="#bd93f9"/>
-    <circle cx="94" cy="36" r="4" fill="#50fa7b"/>
-    <circle cx="50" cy="54" r="2.5" fill="#ff79c6"><animate attributeName="cy" values="46;122" dur="2.1s" repeatCount="indefinite"/></circle>
-    <circle cx="146" cy="60" r="2.5" fill="#50fa7b"><animate attributeName="cy" values="46;124" dur="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="130" cy="48" r="2.5" fill="#f1fa8c"><animate attributeName="cy" values="44;118" dur="2.5s" repeatCount="indefinite"/></circle>"""
-    elif mood == "alert":
-        eyes_svg = """
-      <rect x="74" y="76" width="11" height="11" fill="#f1fa8c"/>
-      <rect x="78" y="79" width="4" height="5" fill="#11111b"/>
-      <rect x="103" y="76" width="11" height="11" fill="#f1fa8c"/>
-      <rect x="107" y="79" width="4" height="5" fill="#11111b"/>"""
-        extra_svg = f"""
-    <!-- Pulsing incident alert badge -->
+        sprite_svg = """
+    <!-- Jump shadow -->
+    <ellipse cx="95" cy="131" rx="25" ry="2.8" fill="#11111b">
+      <animate attributeName="rx" values="25;18;25" dur="0.8s" repeatCount="indefinite"/>
+    </ellipse>
     <g>
-      <rect x="132" y="48" width="24" height="24" rx="4" fill="#ff5555"/>
-      <text x="144" y="65" text-anchor="middle" fill="#ffffff" font-family="{MONO_FONT}" font-size="15" font-weight="bold">!</text>
-      <animate attributeName="opacity" values="1;0.25;1" dur="0.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 2; 0 -3.5; 0 2" dur="0.8s" repeatCount="indefinite"/>
+      <path d="M73 115 C54 113 53 95 61 89" stroke="#bd93f9" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <rect x="76" y="120" width="13" height="9" rx="4" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <rect x="101" y="120" width="13" height="9" rx="4" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <rect x="72" y="92" width="46" height="30" rx="11" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="83" y="98" width="24" height="18" rx="7" fill="#313244"/>
+      <!-- Raised celebrating paws -->
+      <g transform="rotate(-32 74 96)">
+        <rect x="66" y="73" width="12" height="23" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+        <circle cx="72" cy="78" r="2" fill="#ff79c6"/>
+      </g>
+      <g transform="rotate(32 116 96)">
+        <rect x="112" y="73" width="12" height="23" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+        <circle cx="118" cy="78" r="2" fill="#ff79c6"/>
+      </g>
+      <!-- Head + party hat -->
+      <polygon points="70,52 70,65 82,62" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <polygon points="120,52 120,65 108,62" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <polygon points="95,48 86,62 104,62" fill="#bd93f9"/>
+      <circle cx="95" cy="47" r="2.8" fill="#50fa7b"/>
+      <rect x="68" y="62" width="54" height="32" rx="7" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <path d="M77 78 L82 73 L87 78" stroke="#f1fa8c" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M103 78 L108 73 L113 78" stroke="#f1fa8c" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M90 83 Q95 89 100 83 Z" fill="#ff79c6"/>
+    </g>
+    <!-- Falling confetti -->
+    <circle cx="40" cy="54" r="2.4" fill="#ff79c6"><animate attributeName="cy" values="48;126" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="52" cy="60" r="2.2" fill="#8be9fd"><animate attributeName="cy" values="48;126" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="58" r="2.4" fill="#50fa7b"><animate attributeName="cy" values="48;126" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="152" cy="50" r="2.2" fill="#f1fa8c"><animate attributeName="cy" values="48;126" dur="2.2s" begin="0.4s" repeatCount="indefinite"/></circle>"""
+    elif mood == "alert":
+        sprite_svg = f"""
+    <!-- Startled arched back & puffed tail -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-0.7 0; 0.7 0; -0.7 0" dur="0.22s" repeatCount="indefinite"/>
+      <path d="M128 104 L124 88 L128 84 L124 70 L129 66 L127 54 L135 59 L140 54 L139 67 L143 72 L138 85 L142 90 L135 104 Z" fill="#242938" stroke="#bd93f9" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="113" y="104" width="7" height="25" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <rect x="123" y="102" width="7" height="27" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <rect x="65" y="102" width="7" height="27" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <rect x="75" y="104" width="7" height="25" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+      <path d="M64 106 C66 74 128 74 131 106 C121 108 115 95 98 95 C81 95 75 108 64 106 Z" fill="#242938" stroke="#bd93f9" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M84 81 L89 73 L94 79 L99 71 L104 79 L109 73 L114 81" fill="#242938" stroke="#bd93f9" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="31,63 45,67 41,77" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <polygon points="93,63 79,67 83,77" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="38" y="65" width="48" height="33" rx="7" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="45" y="73" width="11" height="11" rx="2" fill="#f1fa8c"/>
+      <rect x="49.5" y="76.5" width="3" height="4.5" fill="#11111b"/>
+      <rect x="68" y="73" width="11" height="11" rx="2" fill="#f1fa8c"/>
+      <rect x="72.5" y="76.5" width="3" height="4.5" fill="#11111b"/>
+      <rect x="59.5" y="85" width="5" height="3" rx="1" fill="#ff79c6"/>
+      <path d="M56 91 Q59 89 62 91 T68 91" stroke="#ff5555" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <line x1="29" y1="80" x2="38" y2="82" stroke="#6272a4" stroke-width="1.8"/>
+      <line x1="29" y1="87" x2="38" y2="86" stroke="#6272a4" stroke-width="1.8"/>
+    </g>
+    <!-- Pulsing alert badge -->
+    <g>
+      <rect x="99" y="47" width="20" height="20" rx="4" fill="#ff5555"/>
+      <text x="109" y="62" text-anchor="middle" fill="#ffffff" font-family="{MONO_FONT}" font-size="14" font-weight="bold">!</text>
+      <animate attributeName="opacity" values="1;0.25;1" dur="0.85s" repeatCount="indefinite"/>
     </g>"""
     else:
-        eyes_svg = """
-      <rect x="75" y="82" width="10" height="3" fill="#8be9fd"/>
-      <rect x="103" y="82" width="10" height="3" fill="#8be9fd"/>"""
-        extra_svg = f"""
-    <!-- Floating Zzz -->
-    <text x="130" y="72" fill="#bd93f9" font-family="{MONO_FONT}" font-size="13" font-weight="bold">z
-      <animate attributeName="y" values="76;56" dur="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0" dur="2.8s" repeatCount="indefinite"/>
+        sprite_svg = f"""
+    <!-- Warm 1U mini-server -->
+    <rect x="32" y="122" width="126" height="9" rx="2.5" fill="#242938" stroke="#45475a" stroke-width="1.2"/>
+    <circle cx="40" cy="126.5" r="1.6" fill="#50fa7b">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="46" cy="126.5" r="1.6" fill="#00aa88"/>
+    <line x1="134" y1="125" x2="134" y2="128" stroke="#45475a" stroke-width="1.5"/>
+    <line x1="140" y1="125" x2="140" y2="128" stroke="#45475a" stroke-width="1.5"/>
+    <line x1="146" y1="125" x2="146" y2="128" stroke="#45475a" stroke-width="1.5"/>
+    <!-- Ziggy curled up sleeping -->
+    <path d="M137 111 C152 109 154 121 139 121" stroke="#bd93f9" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <rect x="76" y="92" width="66" height="30" rx="13" fill="#242938" stroke="#bd93f9" stroke-width="2">
+      <animate attributeName="y" values="92;89.5;92" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="30;32.5;30" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="122" y="115" width="16" height="7" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+    <rect x="41" y="115" width="15" height="7" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+    <rect x="77" y="115" width="15" height="7" rx="3.5" fill="#242938" stroke="#bd93f9" stroke-width="1.8"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -1; 0 0" dur="3.4s" repeatCount="indefinite"/>
+      <polygon points="47,74 45,88 59,85" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <polygon points="91,74 93,88 79,85" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="45" y="85" width="48" height="32" rx="7" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <path d="M53 99 Q58 103 63 99" stroke="#8be9fd" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+      <path d="M75 99 Q80 103 85 99" stroke="#8be9fd" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+      <rect x="66" y="105" width="6" height="4" rx="1" fill="#ff79c6"/>
+      <line x1="36" y1="102" x2="45" y2="103" stroke="#6272a4" stroke-width="1.8"/>
+      <line x1="36" y1="107" x2="45" y2="106" stroke="#6272a4" stroke-width="1.8"/>
+      <line x1="93" y1="103" x2="102" y2="102" stroke="#6272a4" stroke-width="1.8"/>
+      <line x1="93" y1="106" x2="102" y2="107" stroke="#6272a4" stroke-width="1.8"/>
+    </g>
+    <text x="106" y="78" fill="#bd93f9" font-family="{MONO_FONT}" font-size="12" font-weight="bold">z
+      <animate attributeName="y" values="80;58" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/>
     </text>
-    <text x="144" y="58" fill="#8be9fd" font-family="{MONO_FONT}" font-size="15" font-weight="bold">Z
-      <animate attributeName="y" values="66;44" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;0" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+    <text x="122" y="66" fill="#8be9fd" font-family="{MONO_FONT}" font-size="15" font-weight="bold">Z
+      <animate attributeName="y" values="72;48" dur="3s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1.1s" repeatCount="indefinite"/>
     </text>"""
 
     return f"""<svg width="800" height="158" viewBox="0 0 800 158" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -303,21 +396,7 @@ def build_ziggy_svg(mood: str, detail: str) -> str:
 
   <!-- Pixel-art sprite viewport & Ziggy Cyber-Cat -->
   <g transform="translate(0, 5)">
-    <rect x="22" y="42" width="146" height="96" rx="6" fill="#181825" stroke="#313244"/>
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2.2s" repeatCount="indefinite"/>
-      <rect x="48" y="98" width="8" height="18" fill="#bd93f9"/>
-      <rect x="42" y="90" width="8" height="12" fill="#bd93f9"/>
-      <polygon points="68,52 68,68 82,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
-      <polygon points="120,52 120,68 106,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
-      <rect x="66" y="64" width="56" height="38" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
-      <rect x="62" y="100" width="64" height="26" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
-      <rect x="91" y="87" width="6" height="4" rx="1" fill="#ff79c6"/>
-      <line x1="56" y1="84" x2="66" y2="85" stroke="#6272a4" stroke-width="2"/>
-      <line x1="56" y1="90" x2="66" y2="89" stroke="#6272a4" stroke-width="2"/>
-      <line x1="122" y1="85" x2="132" y2="84" stroke="#6272a4" stroke-width="2"/>
-      <line x1="122" y1="89" x2="132" y2="90" stroke="#6272a4" stroke-width="2"/>{eyes_svg}
-    </g>{extra_svg}
+    <rect x="22" y="42" width="146" height="96" rx="6" fill="#181825" stroke="#313244"/>{sprite_svg}
   </g>
 
   <!-- Terminal prompt & telemetry in exact terminal.svg colors -->
