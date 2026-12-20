@@ -172,45 +172,44 @@ def build_ziggy_svg(mood: str, detail: str) -> str:
         "happy": {
             "badge": "● active (coding)",
             "badge_color": "#50fa7b",
-            "accent": "#00aa88",
-            "header": "ziggy@linux · Cyber-Cat Daemon",
             "default_detail": "Active commit streak · systems nominal",
-            "energy": "████████░░ 86%  ·  Mood: purring & compiling",
+            "energy": "████████░░ 86%",
+            "mood_text": "purring & compiling",
             "quote": '"Compiling kernels & chasing laser pointers at 3 AM."',
         },
         "party": {
             "badge": "★ release-party",
             "badge_color": "#bd93f9",
-            "accent": "#bd93f9",
-            "header": "ziggy@linux · Release Party Mode",
             "default_detail": "New release shipped in the last 7 days!",
-            "energy": "██████████ 100% ·  Mood: shipping to prod",
+            "energy": "██████████ 100%",
+            "mood_text": "shipping to prod",
             "quote": '"Shipped cleanly on Friday and nothing exploded!"',
         },
         "alert": {
             "badge": "✗ ci-alert (failed)",
             "badge_color": "#ff5555",
-            "accent": "#ff5555",
-            "header": "ziggy@linux · On-Call Incident",
             "default_detail": "Public workflow failed · investigating logs...",
-            "energy": "██████░░░░ 62%  ·  Mood: tail puffed, reading logs",
+            "energy": "██████░░░░ 62%",
+            "mood_text": "tail puffed, reading logs",
             "quote": '"Wait... who pushed to main without running tests?!"',
         },
         "sleep": {
             "badge": "○ idle (hibernating)",
             "badge_color": "#8be9fd",
-            "accent": "#6272a4",
-            "header": "ziggy@linux · Hibernate Mode",
             "default_detail": "4+ days without public commits · recharging mana",
-            "energy": "████░░░░░░ 42%  ·  Mood: curled up on a warm server",
+            "energy": "████░░░░░░ 42%",
+            "mood_text": "curled up on a warm server",
             "quote": '"zzZ... dreaming of zero-downtime migrations... zzZ"',
         },
     }
 
     cfg = presets.get(mood, presets["happy"])
-    safe_detail = html.escape(detail or cfg["default_detail"])
-    safe_header = html.escape(cfg["header"])
+    raw_detail = detail or cfg["default_detail"]
+    if len(raw_detail) > 64:
+        raw_detail = raw_detail[:61] + "..."
+    safe_detail = html.escape(raw_detail)
     safe_energy = html.escape(cfg["energy"])
+    safe_mood_text = html.escape(cfg["mood_text"])
     safe_quote = html.escape(cfg["quote"])
     safe_badge = html.escape(cfg["badge"])
 
@@ -272,7 +271,7 @@ def build_ziggy_svg(mood: str, detail: str) -> str:
       <animate attributeName="opacity" values="0;1;0" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
     </text>"""
 
-    return f"""<svg width="800" height="152" viewBox="0 0 800 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg width="800" height="158" viewBox="0 0 800 158" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="ziggyPurpleGlow" cx="92%" cy="92%" r="60%">
       <stop offset="0%" stop-color="#bd93f9" stop-opacity="0.22"/>
@@ -285,42 +284,57 @@ def build_ziggy_svg(mood: str, detail: str) -> str:
     </radialGradient>
   </defs>
 
-  <!-- Window frame & radial glows matching terminal.svg -->
-  <rect x="2" y="2" width="796" height="148" rx="8" fill="#1e1e2e"/>
-  <rect x="2" y="2" width="796" height="148" rx="8" fill="url(#ziggyPurpleGlow)"/>
-  <rect x="2" y="2" width="796" height="148" rx="8" fill="url(#ziggyCachyGlow)"/>
-  <rect x="2" y="2" width="796" height="148" rx="8" fill="none" stroke="#45475a" stroke-width="1.5"/>
+  <!-- Window frame & radial glows identical to terminal.svg -->
+  <rect x="2" y="2" width="796" height="154" rx="8" fill="#1e1e2e"/>
+  <rect x="2" y="2" width="796" height="154" rx="8" fill="url(#ziggyPurpleGlow)"/>
+  <rect x="2" y="2" width="796" height="154" rx="8" fill="url(#ziggyCachyGlow)"/>
+  <rect x="2" y="2" width="796" height="154" rx="8" fill="none" stroke="#45475a" stroke-width="1.5"/>
 
-  <!-- KDE Breeze titlebar -->
-  <path d="M2 10C2 5.58 5.58 2 10 2H790C794.42 2 798 5.58 798 10V32H2V10Z" fill="#181825"/>
-  <line x1="2" y1="32" x2="798" y2="32" stroke="{cfg["accent"]}" stroke-width="1.2" opacity="0.65"/>
-  <text x="20" y="21" fill="#cdd6f4" font-family="{MONO_FONT}" font-size="12">systemctl status ziggy.service</text>
-  <text x="780" y="21" text-anchor="end" fill="{cfg["badge_color"]}" font-family="{MONO_FONT}" font-size="12" font-weight="bold">{safe_badge}</text>
+  <!-- KDE Plasma titlebar identical to terminal.svg -->
+  <path d="M2 10C2 5.58172 5.58172 2 10 2H790C794.418 2 798 5.58172 798 10V36H2V10Z" fill="#181825"/>
+  <line x1="2" y1="36" x2="798" y2="36" stroke="#bd93f9" stroke-width="1.2" opacity="0.6"/>
+  <text x="400" y="23" text-anchor="middle" fill="#bd93f9" font-family="{MONO_FONT}" font-size="12">andrefelipe@linux: ~/pet</text>
 
-  <!-- Pixel-art sprite viewport -->
-  <rect x="22" y="42" width="146" height="96" rx="6" fill="#181825" stroke="#313244"/>
+  <!-- KDE Breeze window buttons (Minimize, Maximize, Close) -->
+  <path d="M717 16.5L722 21.5L727 16.5" stroke="#cdd6f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M743 21.5L748 16.5L753 21.5" stroke="#cdd6f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="774" cy="19" r="9" fill="#313244" opacity="0.8"/>
+  <path d="M770 15L778 23M778 15L770 23" stroke="#f8f8f2" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Ziggy Cyber-Cat sprite -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2.2s" repeatCount="indefinite"/>
-    <rect x="48" y="98" width="8" height="18" fill="#bd93f9"/>
-    <rect x="42" y="90" width="8" height="12" fill="#bd93f9"/>
-    <polygon points="68,52 68,68 82,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
-    <polygon points="120,52 120,68 106,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
-    <rect x="66" y="64" width="56" height="38" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
-    <rect x="62" y="100" width="64" height="26" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
-    <rect x="91" y="87" width="6" height="4" rx="1" fill="#ff79c6"/>
-    <line x1="56" y1="84" x2="66" y2="85" stroke="#6272a4" stroke-width="2"/>
-    <line x1="56" y1="90" x2="66" y2="89" stroke="#6272a4" stroke-width="2"/>
-    <line x1="122" y1="85" x2="132" y2="84" stroke="#6272a4" stroke-width="2"/>
-    <line x1="122" y1="89" x2="132" y2="90" stroke="#6272a4" stroke-width="2"/>{eyes_svg}
-  </g>{extra_svg}
+  <!-- Pixel-art sprite viewport & Ziggy Cyber-Cat -->
+  <g transform="translate(0, 5)">
+    <rect x="22" y="42" width="146" height="96" rx="6" fill="#181825" stroke="#313244"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2; 0 0" dur="2.2s" repeatCount="indefinite"/>
+      <rect x="48" y="98" width="8" height="18" fill="#bd93f9"/>
+      <rect x="42" y="90" width="8" height="12" fill="#bd93f9"/>
+      <polygon points="68,52 68,68 82,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <polygon points="120,52 120,68 106,64" fill="#313244" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="66" y="64" width="56" height="38" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="62" y="100" width="64" height="26" rx="6" fill="#242938" stroke="#bd93f9" stroke-width="2"/>
+      <rect x="91" y="87" width="6" height="4" rx="1" fill="#ff79c6"/>
+      <line x1="56" y1="84" x2="66" y2="85" stroke="#6272a4" stroke-width="2"/>
+      <line x1="56" y1="90" x2="66" y2="89" stroke="#6272a4" stroke-width="2"/>
+      <line x1="122" y1="85" x2="132" y2="84" stroke="#6272a4" stroke-width="2"/>
+      <line x1="122" y1="89" x2="132" y2="90" stroke="#6272a4" stroke-width="2"/>{eyes_svg}
+    </g>{extra_svg}
+  </g>
 
-  <!-- Status telemetry -->
-  <text x="190" y="60" fill="#bd93f9" font-family="{MONO_FONT}" font-size="14" font-weight="bold">{safe_header}</text>
-  <text x="190" y="84" fill="#f8f8f2" font-family="{MONO_FONT}" font-size="13">{safe_detail}</text>
-  <text x="190" y="107" fill="#59c8b2" font-family="{MONO_FONT}" font-size="12">{safe_energy}</text>
-  <text x="190" y="129" fill="#6272a4" font-family="{MONO_FONT}" font-size="12" font-style="italic">{safe_quote}</text>
+  <!-- Terminal prompt & telemetry in exact terminal.svg colors -->
+  <text x="190" y="63" font-family="{MONO_FONT}" font-size="13">
+    <tspan fill="#50fa7b" font-weight="bold">andrefelipe</tspan><tspan fill="#6272a4">@</tspan><tspan fill="#bd93f9" font-weight="bold">linux</tspan><tspan fill="#6272a4">:~$ </tspan><tspan fill="#f8f8f2" font-weight="bold">systemctl status ziggy</tspan>
+  </text>
+  <text x="772" y="63" text-anchor="end" fill="{cfg["badge_color"]}" font-family="{MONO_FONT}" font-size="12" font-weight="bold">{safe_badge}</text>
+
+  <text x="190" y="89" font-family="{MONO_FONT}" font-size="12.5">
+    <tspan fill="#8be9fd" font-weight="bold">Status: </tspan><tspan fill="#f8f8f2">{safe_detail}</tspan>
+  </text>
+  <text x="190" y="112" font-family="{MONO_FONT}" font-size="12.5">
+    <tspan fill="#50fa7b" font-weight="bold">Energy: </tspan><tspan fill="#f8f8f2">{safe_energy}</tspan><tspan fill="#6272a4">  ·  </tspan><tspan fill="#ff79c6" font-weight="bold">Mood: </tspan><tspan fill="#f8f8f2">{safe_mood_text}</tspan>
+  </text>
+  <text x="190" y="135" font-family="{MONO_FONT}" font-size="12.5">
+    <tspan fill="#f1fa8c" font-weight="bold">Log:    </tspan><tspan fill="#cdd6f4">{safe_quote}</tspan>
+  </text>
 </svg>
 """
 
