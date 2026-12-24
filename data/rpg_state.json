@@ -1,6 +1,32 @@
 {
-  "total_rolls": 0,
-  "last_roll": null,
-  "history": [],
+  "total_rolls": 1,
+  "last_roll": {
+    "actor": "AndreFelipe265",
+    "class_key": "sysadmin",
+    "class_name": "Sysadmin",
+    "icon": "🐧",
+    "d20": 13,
+    "bonus": 4,
+    "total": 17,
+    "tier": "success",
+    "tier_label": "Success (15–19)",
+    "outcome": "✓ Patched kernel, rotated certs, drank coffee.",
+    "date": "2026-12-24"
+  },
+  "history": [
+    {
+      "actor": "AndreFelipe265",
+      "class_key": "sysadmin",
+      "class_name": "Sysadmin",
+      "icon": "🐧",
+      "d20": 13,
+      "bonus": 4,
+      "total": 17,
+      "tier": "success",
+      "tier_label": "Success (15–19)",
+      "outcome": "✓ Patched kernel, rotated certs, drank coffee.",
+      "date": "2026-12-24"
+    }
+  ],
   "hall_of_fame": []
 }

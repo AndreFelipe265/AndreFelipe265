@@ -60,14 +60,14 @@ Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via Git
 </p>
 
 <!-- RPG:START -->
-> No adventurers yet — click a class above to make the first roll!
+> **Last roll:** `@AndreFelipe265` played **🐧 Sysadmin** and rolled `🎲 13 + 4 = 17` — *✓ Patched kernel, rotated certs, drank coffee.*
 
 | Adventurer | Class | Roll | Total | Outcome |
 | :--- | :--- | :---: | :---: | :--- |
-| `—` | — | — | — | Waiting for the first D20... |
+| `@AndreFelipe265` | 🐧 Sysadmin | **13** <sub>+4</sub> | **17** | ✓ Patched kernel, rotated certs, drank coffee. |
 
 <details>
-<summary>🏆 Hall of Fame (0 Nat 20s · 0 total rolls)</summary>
+<summary>🏆 Hall of Fame (0 Nat 20s · 1 total roll)</summary>
 
 - No critical `Nat 20` rolled yet. Will you be the first?
 
