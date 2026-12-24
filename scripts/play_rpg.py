@@ -357,7 +357,18 @@ def build_rpg_board_svg(state: dict[str, Any]) -> str:
 """
 
 
-def render_rpg_markdown(state: dict[str, Any]) -> str:
+def write_versioned_board(board_dir: Path, state: dict[str, Any]) -> str:
+    """Remove old rpg-board*.svg files and write a fresh uniquely-named SVG to bypass GitHub CDN cache."""
+    board_dir.mkdir(parents=True, exist_ok=True)
+    for old_file in board_dir.glob("rpg-board*.svg"):
+        old_file.unlink()
+    total_rolls = int(state.get("total_rolls") or 0)
+    filename = f"rpg-board-{total_rolls}.svg"
+    (board_dir / filename).write_text(build_rpg_board_svg(state), encoding="utf-8")
+    return filename
+
+
+def render_rpg_markdown(state: dict[str, Any], board_filename: str) -> str:
     hof = state.get("hall_of_fame") or []
     total_rolls = int(state.get("total_rolls") or 0)
     roll_word = "roll" if total_rolls == 1 else "rolls"
@@ -365,7 +376,7 @@ def render_rpg_markdown(state: dict[str, Any]) -> str:
     lines = [
         START_MARKER,
         '<p align="center">',
-        f'  <img width="100%" src="./assets/rpg-board.svg?v={total_rolls}" alt="RPG History Board" />',
+        f'  <img width="100%" src="./assets/{board_filename}" alt="RPG History Board" />',
         "</p>",
         "",
         "<details>",
@@ -444,10 +455,9 @@ def main() -> int:
     state = load_state(args.state)
 
     if args.render_only:
-        args.board.parent.mkdir(parents=True, exist_ok=True)
-        args.board.write_text(build_rpg_board_svg(state), encoding="utf-8")
-        update_readme_block(args.readme, render_rpg_markdown(state))
-        print(f"[rpg] Rendered {args.board} and {args.readme} from {args.state}")
+        board_filename = write_versioned_board(args.board.parent, state)
+        update_readme_block(args.readme, render_rpg_markdown(state, board_filename))
+        print(f"[rpg] Rendered {args.board.parent / board_filename} and {args.readme} from {args.state}")
         return 0
 
     cls_key = args.cls_key
@@ -474,9 +484,8 @@ def main() -> int:
 
     args.state.parent.mkdir(parents=True, exist_ok=True)
     args.state.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    args.board.parent.mkdir(parents=True, exist_ok=True)
-    args.board.write_text(build_rpg_board_svg(state), encoding="utf-8")
-    update_readme_block(args.readme, render_rpg_markdown(state))
+    board_filename = write_versioned_board(args.board.parent, state)
+    update_readme_block(args.readme, render_rpg_markdown(state, board_filename))
 
     if args.comment_out:
         args.comment_out.write_text(format_issue_comment(entry), encoding="utf-8")

@@ -61,7 +61,7 @@ Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via Git
 
 <!-- RPG:START -->
 <p align="center">
-  <img width="100%" src="./assets/rpg-board.svg?v=3" alt="RPG History Board" />
+  <img width="100%" src="./assets/rpg-board-3.svg" alt="RPG History Board" />
 </p>
 
 <details>
