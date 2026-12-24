@@ -1,18 +1,30 @@
 {
-  "total_rolls": 2,
+  "total_rolls": 3,
   "last_roll": {
     "actor": "AndreFelipe265",
-    "class_key": "wizard",
-    "class_name": "Wizard",
-    "d20": 5,
+    "class_key": "warrior",
+    "class_name": "Warrior",
+    "d20": 6,
     "bonus": 3,
-    "total": 8,
+    "total": 9,
     "tier": "fail",
     "tier_label": "Fail (DC 10 missed)",
-    "outcome": "Tests failed only after merging into main.",
+    "outcome": "Slashed at a memory leak and spawned two more.",
     "date": "2026-12-24"
   },
   "history": [
+    {
+      "actor": "AndreFelipe265",
+      "class_key": "warrior",
+      "class_name": "Warrior",
+      "d20": 6,
+      "bonus": 3,
+      "total": 9,
+      "tier": "fail",
+      "tier_label": "Fail (DC 10 missed)",
+      "outcome": "Slashed at a memory leak and spawned two more.",
+      "date": "2026-12-24"
+    },
     {
       "actor": "AndreFelipe265",
       "class_key": "wizard",

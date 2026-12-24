@@ -61,11 +61,11 @@ Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via Git
 
 <!-- RPG:START -->
 <p align="center">
-  <img width="100%" src="./assets/rpg-board.svg?v=2" alt="RPG History Board" />
+  <img width="100%" src="./assets/rpg-board.svg?v=3" alt="RPG History Board" />
 </p>
 
 <details>
-<summary>Hall of Fame (0 Nat 20s · 2 total rolls)</summary>
+<summary>Hall of Fame (0 Nat 20s · 3 total rolls)</summary>
 
 - No critical `NAT 20` rolled yet. Will you be the first?
 
