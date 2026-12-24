@@ -48,6 +48,36 @@
   <img width="100%" src="./assets/divider.svg" alt="" />
 </p>
 
+### `~/rpg`
+
+Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via GitHub Actions:
+
+<p align="left">
+  <a href="https://github.com/AndreFelipe265/AndreFelipe265/issues/new?title=roll%7Cwarrior&body=Click+Submit+new+issue+to+roll+your+D20+as+a+Warrior!"><img src="./assets/rpg-warrior.svg" height="32" alt="Warrior (+3)" /></a>
+  <a href="https://github.com/AndreFelipe265/AndreFelipe265/issues/new?title=roll%7Crogue&body=Click+Submit+new+issue+to+roll+your+D20+as+a+Rogue!"><img src="./assets/rpg-rogue.svg" height="32" alt="Rogue (+3)" /></a>
+  <a href="https://github.com/AndreFelipe265/AndreFelipe265/issues/new?title=roll%7Cwizard&body=Click+Submit+new+issue+to+roll+your+D20+as+a+Wizard!"><img src="./assets/rpg-wizard.svg" height="32" alt="Wizard (+3)" /></a>
+  <a href="https://github.com/AndreFelipe265/AndreFelipe265/issues/new?title=roll%7Csysadmin&body=Click+Submit+new+issue+to+roll+your+D20+as+a+Sysadmin!"><img src="./assets/rpg-sysadmin.svg" height="32" alt="Sysadmin (+4)" /></a>
+</p>
+
+<!-- RPG:START -->
+> No adventurers yet — click a class above to make the first roll!
+
+| Adventurer | Class | Roll | Total | Outcome |
+| :--- | :--- | :---: | :---: | :--- |
+| `—` | — | — | — | Waiting for the first D20... |
+
+<details>
+<summary>🏆 Hall of Fame (0 Nat 20s · 0 total rolls)</summary>
+
+- No critical `Nat 20` rolled yet. Will you be the first?
+
+</details>
+<!-- RPG:END -->
+
+<p align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</p>
+
 ### `~/music`
 
 <p align="left">

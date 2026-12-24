@@ -1,0 +1,6 @@
+<svg width="142" height="32" viewBox="0 0 142 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="140.5" height="30.5" rx="6" fill="#181825" stroke="#45475a" stroke-width="1.5"/>
+  <path d="M0.75 6.75C0.75 3.43629 3.43629 0.75 6.75 0.75H33V31.25H6.75C3.43629 31.25 0.75 28.5637 0.75 25.25V6.75Z" fill="#313244"/>
+  <text x="17" y="21" text-anchor="middle" font-size="14">🗡️</text>
+  <text x="87" y="20" text-anchor="middle" fill="#50fa7b" font-family="'JetBrains Mono', 'Hack', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700">ROGUE (+3)</text>
+</svg>
