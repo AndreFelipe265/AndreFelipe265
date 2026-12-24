@@ -1,18 +1,30 @@
 {
-  "total_rolls": 3,
+  "total_rolls": 4,
   "last_roll": {
     "actor": "AndreFelipe265",
-    "class_key": "warrior",
-    "class_name": "Warrior",
-    "d20": 6,
+    "class_key": "rogue",
+    "class_name": "Rogue",
+    "d20": 20,
     "bonus": 3,
-    "total": 9,
-    "tier": "fail",
-    "tier_label": "Fail (DC 10 missed)",
-    "outcome": "Slashed at a memory leak and spawned two more.",
+    "total": 23,
+    "tier": "nat20",
+    "tier_label": "Critical Success (Nat 20)",
+    "outcome": "NAT 20! Ping dropped to 0ms and the printer obeyed.",
     "date": "2026-12-24"
   },
   "history": [
+    {
+      "actor": "AndreFelipe265",
+      "class_key": "rogue",
+      "class_name": "Rogue",
+      "d20": 20,
+      "bonus": 3,
+      "total": 23,
+      "tier": "nat20",
+      "tier_label": "Critical Success (Nat 20)",
+      "outcome": "NAT 20! Ping dropped to 0ms and the printer obeyed.",
+      "date": "2026-12-24"
+    },
     {
       "actor": "AndreFelipe265",
       "class_key": "warrior",
@@ -50,5 +62,12 @@
       "date": "2026-12-24"
     }
   ],
-  "hall_of_fame": []
+  "hall_of_fame": [
+    {
+      "actor": "AndreFelipe265",
+      "class_name": "Rogue",
+      "total": 23,
+      "date": "2026-12-24"
+    }
+  ]
 }
