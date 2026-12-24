@@ -365,7 +365,7 @@ def render_rpg_markdown(state: dict[str, Any]) -> str:
     lines = [
         START_MARKER,
         '<p align="center">',
-        '  <img width="100%" src="./assets/rpg-board.svg" alt="RPG History Board" />',
+        f'  <img width="100%" src="./assets/rpg-board.svg?v={total_rolls}" alt="RPG History Board" />',
         "</p>",
         "",
         "<details>",
