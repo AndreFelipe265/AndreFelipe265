@@ -1,18 +1,30 @@
 {
-  "total_rolls": 1,
+  "total_rolls": 2,
   "last_roll": {
     "actor": "AndreFelipe265",
-    "class_key": "sysadmin",
-    "class_name": "Sysadmin",
-    "d20": 13,
-    "bonus": 4,
-    "total": 17,
-    "tier": "success",
-    "tier_label": "Success (15–19)",
-    "outcome": "Patched kernel, rotated certs, drank coffee.",
+    "class_key": "wizard",
+    "class_name": "Wizard",
+    "d20": 5,
+    "bonus": 3,
+    "total": 8,
+    "tier": "fail",
+    "tier_label": "Fail (DC 10 missed)",
+    "outcome": "Tests failed only after merging into main.",
     "date": "2026-12-24"
   },
   "history": [
+    {
+      "actor": "AndreFelipe265",
+      "class_key": "wizard",
+      "class_name": "Wizard",
+      "d20": 5,
+      "bonus": 3,
+      "total": 8,
+      "tier": "fail",
+      "tier_label": "Fail (DC 10 missed)",
+      "outcome": "Tests failed only after merging into main.",
+      "date": "2026-12-24"
+    },
     {
       "actor": "AndreFelipe265",
       "class_key": "sysadmin",

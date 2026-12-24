@@ -65,7 +65,7 @@ Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via Git
 </p>
 
 <details>
-<summary>Hall of Fame (0 Nat 20s · 1 total roll)</summary>
+<summary>Hall of Fame (0 Nat 20s · 2 total rolls)</summary>
 
 - No critical `NAT 20` rolled yet. Will you be the first?
 
