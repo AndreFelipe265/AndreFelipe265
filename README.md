@@ -60,16 +60,14 @@ Pick your class to open a pre-filled Issue and roll a **D20 + modifier** via Git
 </p>
 
 <!-- RPG:START -->
-> **Last roll:** `@AndreFelipe265` played **🐧 Sysadmin** and rolled `🎲 13 + 4 = 17` — *✓ Patched kernel, rotated certs, drank coffee.*
-
-| Adventurer | Class | Roll | Total | Outcome |
-| :--- | :--- | :---: | :---: | :--- |
-| `@AndreFelipe265` | 🐧 Sysadmin | **13** <sub>+4</sub> | **17** | ✓ Patched kernel, rotated certs, drank coffee. |
+<p align="center">
+  <img width="100%" src="./assets/rpg-board.svg" alt="RPG History Board" />
+</p>
 
 <details>
-<summary>🏆 Hall of Fame (0 Nat 20s · 1 total roll)</summary>
+<summary>Hall of Fame (0 Nat 20s · 1 total roll)</summary>
 
-- No critical `Nat 20` rolled yet. Will you be the first?
+- No critical `NAT 20` rolled yet. Will you be the first?
 
 </details>
 <!-- RPG:END -->

@@ -1,6 +1,10 @@
-<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="158.5" height="30.5" rx="6" fill="#181825" stroke="#00aa88" stroke-width="1.5"/>
-  <path d="M0.75 6.75C0.75 3.43629 3.43629 0.75 6.75 0.75H33V31.25H6.75C3.43629 31.25 0.75 28.5637 0.75 25.25V6.75Z" fill="#242938"/>
-  <text x="17" y="21" text-anchor="middle" font-size="14">🐧</text>
-  <text x="96" y="20" text-anchor="middle" fill="#59c8b2" font-family="'JetBrains Mono', 'Hack', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700">SYSADMIN (+4)</text>
+<svg width="162" height="32" viewBox="0 0 162 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="160.5" height="30.5" rx="6" fill="#181825" stroke="#8be9fd" stroke-opacity="0.85" stroke-width="1.5"/>
+  <path d="M0.75 6.75C0.75 3.43629 3.43629 0.75 6.75 0.75H34V31.25H6.75C3.43629 31.25 0.75 28.5637 0.75 25.25V6.75Z" fill="#8be9fd" fill-opacity="0.16"/>
+  <line x1="34" y1="1.5" x2="34" y2="30.5" stroke="#8be9fd" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(17, 16)" stroke="#8be9fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polyline points="-6.5,-4.5 -1,0 -6.5,4.5"/>
+    <line x1="1" y1="4.5" x2="7" y2="4.5"/>
+  </g>
+  <text x="98" y="20" text-anchor="middle" fill="#8be9fd" font-family="'JetBrains Mono', 'Hack', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700">SYSADMIN (+4)</text>
 </svg>
