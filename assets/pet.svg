@@ -79,7 +79,7 @@
   <text x="772" y="63" text-anchor="end" fill="#8be9fd" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="12" font-weight="bold">○ idle (hibernating)</text>
 
   <text x="190" y="89" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="12.5">
-    <tspan fill="#8be9fd" font-weight="bold">Status: </tspan><tspan fill="#f8f8f2">7 days without public commits · recharging mana</tspan>
+    <tspan fill="#8be9fd" font-weight="bold">Status: </tspan><tspan fill="#f8f8f2">8 days without public commits · recharging mana</tspan>
   </text>
   <text x="190" y="112" font-family="'JetBrains Mono', 'Hack', 'Fira Code', 'Noto Sans Mono', ui-monospace, monospace" font-size="12.5">
     <tspan fill="#50fa7b" font-weight="bold">Energy: </tspan><tspan fill="#f8f8f2">████░░░░░░ 42%</tspan><tspan fill="#6272a4">  ·  </tspan><tspan fill="#ff79c6" font-weight="bold">Mood: </tspan><tspan fill="#f8f8f2">curled up on a warm server</tspan>
